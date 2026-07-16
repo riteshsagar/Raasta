@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raasta — Your Trip, Organized</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlJhYXN0YSIsICJzaG9ydF9uYW1lIjogIlJhYXN0YSIsICJkZXNjcmlwdGlvbiI6ICJZb3VyIHRyaXAsIG9uZSBjbGVhciBwYXRoIiwgInN0YXJ0X3VybCI6ICIuL1JhYXN0YS5odG1sIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNGNkYzRUYiLCAidGhlbWVfY29sb3IiOiAiI0ZGNkIzNSIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQVlBQUFCUzNHd0hBQUFLMmtsRVFWUjRuTzNkZll3VTVSMEg4Tzh6TTN0N3U4Y0J0dEMwSEI1bnZmYlFvMElSR2d1K1VHZzExUWEwS3RaaWJadldpbTlGb3lhMWJacmFOTFZOSkUxbzhBVzFEU1l0RlZ1S0JHMzRveGhGVzR5OEpLRGlVZVJWUVN5ZWNMQjd0N3N6Ty8wREljQzk3dTF2YnA1bm51OG4yWDg0K08yencrODd6OHd6czNNS21nbnZtQnJHUFFhS2pscjh1b3A3REtlS2RURGwyNmV3MlFuT0l4dGk2OE1oZjJNMlBmVmxxTU13WkcvR3hxZEtERlVRSW44VE5qNVZJK29nUkZhY2pVK1NvZ3FDZUZFMlBrVkpPZ2lpeFFJMlB3MEJWekFFSW9YWStCUUhpU0JVWFNDNDdVSTJQOFhHZlhSalZUM3NWUE9QMmZ3VXQycDdjTkFCWVBPVExxcnB4VUVGZ00xUHVobHNUMVo4L09TeitVbGpYb1huQkJYTkFHeCswbDJsUFRyZ0FMRDV5UlNWOU9xQUFzRG1KOU1NdEdmN0RRQ2JuMHcxa043MStxMFNzdjhwdWZvOFl5N05uOHp1SitPbEh0dlVhNS8zZWdqRTVxZWs2S3VYcTdvVmdzaDBQUWFBZTM5S210NTZtak1BV2ExYkFMajNwNlRxcWJlN0xZT3krOGttcDgwQVJlNzlLZUhPN1BIVFp3QmU5Q0xMbkp3QmlyZCtrZDFQVmppMTE3a0tSRlpqQU1ocUNnQUtQUHdoQzZVZjM2dzRBNURWR0FDeUdnTkFWanQrSFlEci8yUXBWZmpSSkhZL1dZdUhRR1Exajd0L3NobG5BTElhQTBCV1l3RElhZ3dBV1kwQklLdDVJUytDa2NVNEE1RFZHQUN5R2dOQVZtTUF5R29NQUZtTjl3S1IxVGdEa05VWUFMS2F4MitEa2MwNEE1RFZHQUN5R2xlQnlHcjkvNXJVaEhNYW1sSDd5Ny9ITjREQUIvd1N3c0FIU2dXRXVRNGdmd1JoN2dqQ2p3NGlQTFFmNVEvM0l6eXdFK1VEdTRCeUVOOVlFOGo2QU1UTzlRRFgrL2ozMWRaRGpSalYrOS8xaXlpLysxK1VkMnhHc0cwOWdyYU5RQ0UvUkFOTkpnYkFKRjRObktaV09FMnQ4TDU2RStBWEVXeFpCMy85YWdSYlhqNCttMUJGR0FDVGVUVndKOCtDTzNrV3d2WURLSzFaQ24vZENxQlVpSHRreHVBcVVFS29UM3dHTlRmK0JKbGYvUVB1aEl2akhvNHhyUDlHV05JK3Z4clZnUFNDeGZCZmVoYUZ2enpFdzZKK2NBWklLTyt5NjFGNzd4TlF0WFZ4RDBWckRFQ0N1WisvRU9tN0ZnR3BkTnhEMFJZRGtIQnV5MVNrNS8wMDdtRm9pd0d3Z0hmeE5YQW56NHA3R0ZwaUFDeVJubnMvNEtYaUhvWjJHQUJMcUZGamtMcmttM0VQUXp0T0NNRDJseTI4R1RmRXZxMTFlL0VMTVJaOWZxZWhHVTdqZUpUM2JJdDdLTnJnclJEQ3dzNWp5TjM1NWI3L2tuS2dhck5BYlJhcWJ1VHh4bXhvaG5mQnBYRE9ib2wwZk40WExrR1JBVGlKQVloRFdFYlllUXpvUElid293OVFmbmM3QUtDNFloR2NNYzJvdVc0QnZJa3pJbmxydDJVS3NIcEpKTFZOeEpOZ3paVDM3MERYb3J0UWVQckJTT283VGEyUjFEVVZBNkNwMGt0L1EvRzV4ZUoxVlhZNFZIYTRlRjFUY1JXbyttM1lqZFM0Q2k4OGhiRDlmZmtCam1xSWZadnI4dUlNb0RPL2hPTGFaZUpsVldhWWVFMVRNUUNhQzdhOUpsNVRwVFBpTlUzRkFHZ3UyTHNOOEl1eVJSMVh0cDdCZUNFc2twTUF3YUpCZ0RCM0JHckVhTEdTWWI1RGRvd0c0d3hnZ1BEWVlkbDYrUTdSZWlhei9zRllVYTBDaVJJK1pBbHpIWkY4YmhOeEJqQ0FxaHNoVmlzc2RLSjgrQU94ZXFaakFIVG5wVVFEVU43OUpsQXVpOVV6SFFPZ09mZWNDY2VmSGljazJMVlZyRllTTUFDYTg4N3Y1ODdTQ3Zsdi9GdTBudWtZQUkycG1sclV6THhSckY3NTBIdnd0NjBYcTVjRTFxOENSVUZxbTZhdnVST3EvaXloYWtCeDNZckVQUWlzV3J3UUp2NzVRNUdhNlN1K2kvUVYzNnQrT0I4TGN4MG92cmljRjhET3dDL0VhTVp0SEkvYXVmZkNhNTBtV3JkcitVS0VSOXRGYXlZQkF4QUg1VUNsTTFDMWRWRDFJK0dNYVlaN2RndThTVFBnTmpTTHY1M2Z0Z0hGZFRIK0VoQ05NUURDVktZZUkvNzBadHpET0tuOC9pN2tGOS9EUTU5ZWNCVW93Y29mSFVUdTRWdDQ2Tk1INjFlQmt2cjVnOTF2SXJmNEhwUS9QQkQzVUxUR1E2QUVLcXhkaHM1bHZ3UDhVdHhEMFI0RGtDREJ6cTNvZkhZaC9MZGZqM3NveG1BQUVpRFkremE2Vmk5QjZmVTFjUS9GT0x3UVp1aFpRSGkwSGNYL1BJL2l1aFVJOXJYRlBSeGpjUlhJVkk0TFZUY2NhcVRjVnlWdHhFTWdRNm02RWFpWlBnYzEwK2NnMlBNV09wOTVHUDVidk5HdFVud3dWdlhiTUhidXVQTXg3UDZua1BuT3o0RlVPdmJ0YWRLTGgwQkpvUlRTczc2TllmYzlBWldwajNzMHhtQUFFc1pybVlMNkI1Ynk2VzhEeEFBa2tOczRIblYzL0I1dytRQ3MvakFBQ1pXYU1CMlp1ZmZGUFF6dDhUcUE4T2NQTzQvaThQd3ZkZitCVWxEcExGUzJIczdvc2ZDYVd1Rk5tSWJVaE9tUlBhcXc5dktiNFc5NUdTVitEN2hYdkJsdXFHcUdJY0t1SE5DVlE5RCtQa3B0RzRBMVMrR01ISTNNbk51Ui9zcGNRQWxQeUVvaGU4dHZjZVNCcXhEbWo4cldUZ2dlQXNXc2ZQaC95QzE5RUIyL3VSbGg3b2g0Zldma2FHU3V2VnU4YmxJd0FKcnd0MjlFeDYvblJYTHZmdTNNRytDT08wKzhiaEl3QUJvSjlyK0RvMzlZQUFTK2JHSEhSZDI4bjhuV1RBZ0dRRE4rMndia2x5OFVyK3UxWElqVXhFdkY2NXFPQWRCUTE1cW40ZS9jSWw0M2UrM2RnRkxpZFUzR2U0R3EzNGJkVkQybXNJeGpmL3dGRU1vK3hOWWRkeDVTVXk2UGZYdnI5T0lNb0tsZ1h4c0tyNjRTcjV1WlBaK3p3Q2w0SVV6Njg0ZHlOZk1yRmlGOTBWV0FseEtwQndCZTQzalVUSnFCNHFhMVlqVk54aGxBWStWRCs5SDE0bkx4dXBuWjg4VnJtb29CMEZ6bjgwK0tMNHQ2bjczZytDMFl4QURvcnR4K0FJVlhWb3JYemN5NVRieW1pYmdLVlAwMjdFWjZmUG5WUzRCeUlEckdWTXNVZUMxVFk5LzJjYjg0QXhnZ09MZ1hoZGYrS1Y0M2V6Vm5BUWJBRVBsVmowRjZ4U3JWT2czZXVSTkZhNXFHQVRCRThONE9GRGY5Uzd4dTF2SnpBUWJBSVBubkhoV3ZXVE5wQnJ4R2UrOFVkUkNHc1A0bExhSngrcnZlUUhIcksrTER6Y3llSC8vL1FVd3Y2MWVCb2hEbGVQTXJIeEVmYjNycTVYREduQnY3LzBVY0x4NENHYWEwZlNOSzBrOS9WZ3AxbHA0TE1BQUdpdUpjSUgzUmxYQS8xU2hlVjNjTWdJR0tiN3dLZitkVzJhS09pK3pzVzJWckdvQUJNRlFVczBEdHhWZkQrZVFZOGJvNll3QU1WZGk4RnY2KzdiSkZYUS9aYi94UXRxYm1HQUJUaGVIeHE4UENhaSs3RG81RnYzUEFDNk5ZQnpkSU5KY0JobWFiZHExL0FYWFgvaGp1cDV2RWFxcFVHcGtyZjRCamYzNUlyS2JPT0FPWUxDd2p0K3B4OGJLWm1kK0NVMytXZUYwZE1RQ0c2M3AxSllKRDc0bldWT2tNTWwvL3ZtaE5YVEVBcGdzQzVGYy9LVjQyKzdXYm9MTER4ZXZxUmgyYzl6bTdUd0xJYXB3QnlHcldQeDZkN01ZWmdLekdBSkRWK0dRNHNocG5BTElhQTBCVzR5b1FXWTB6QUZtTkFTQ3JNUUJrTlFhQXJNWUFrTldzLzBZWTJZMHpBRm1OQVNDck1RQmtOUWFBck1ZQWtOVjRMeEJaeldsWTlvNktleEJFY1doWTlvN2lJUkJaelFNUXpmTUJpUXpBR1lDc3hnQ1ExUndBYVBqclRwNElrMVZPOUx4MzRnOTRGa0EyNGlFUVdlMWtBTWJ5TUlnc2NXcXZjd1lncTNYYjY3OTd3ems4SGFERUd2dk1ydE42bmpNQVdhM0g0LzU5bkFVb2djNCtZKzhQY0FZZ3kvVVlnSjZTUW1TeTNucWFNd0JacmRjQWNCYWdwT2lybC91Y0FSZ0NNbDEvUGV6MTlVT0E5d2hSc2cxb0Q3OTNiaE56UU1acFhMNjczLzRlMEVud1FBb1I2V1NnUFR2Z1ZTQ0dnRXhSU2E5V3RBektFSkR1S3UzUmlxOERNQVNrcThIMDVxQ2JlUTlQakVrajR3YTVZeDcwbGVEQnZpR1J0R3A2c2FwYklSZ0NpbHUxUFZqMXZVQU1BY1ZGb3ZkRW0zZlA5ZU40WGtDUkcvZnNIckcrRmIwYlZISmdSRDJSN3JISUduWTNad01TMUJUUnpqWHlQVGFEUU5XSXF2RlBHTEpERmdhQktoRjE0NTh3NU1mc0RBTDFaYWdhLzRSWVQxb1pCZ0tHdnVsUHBkMnFEVU9SYkhFMmUwLytENTlEa2RVU2lTUThBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmcifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBZlJrbEVRVlI0bk8zZGViUWxaWGt2NExmMjNtZnFBV2kwR1FTYXhnUlVRQ09JQTg0RUhIQUN2S2d4SmtiamRmYkdtT2hLWWt4eU0zaTkxMlJGdlVhRUJDVnh1Qm8wQW9LSXhGa2NBZ3BCRUhFQ1FSU1pvWWN6NzEzM2owNXJBMDEzbis2cS9kV3U3M25XWXFsdDArdTM2NXpkNzIrL1ZhZXFDQnFwZk8wank5UVpBS3BRdk9lU0luVUc3czBYSlpIQmE0NHk0QUVpb25QS044MmlCQnowSVREc0FaWkdLYWlmQTF3REF4K2dXZ3BCOVJ6UUNoajRBTU9sRU93NkIzQW5HZm9BemFBTTdCd0hiUWtNZllCbVV3WjJuQU8xSFlZK3dHaFNCcmJOd2JrUEJqOUFPeWdDVytlZ2JNSFFCMmczWmVDWEhJZ3crQUZ5b3doa1hnQU1mb0M4NVZ3RXNuemhCajhBVzhxeENHVDFnZzErQUxZbHB5S1F4UXMxK0FGWWloeUtRQ2QxZ0xvWi9nQXNWUTZ6bzdVTko0Y3ZIZ0QxYStzMm9IVXZxbS93QTFDRGJzdUtRS3RPQVJqK0FOU2xiVE9tRlcybWJWOFVBSnF0RGR1QWtkOEFHUDRBREZzYlpzOUlGNEEyZkFFQUdFMmpQb05HY29VeDZnY2RnSFlaeFZNQ0k3Y0JNUHdCYUpwUm5FMGoxVmo2cjM3RXlCMWdBUExSZmUrM1JtYXVqa1JRZ3grQVVUSUtSYUR4cHdBTWZ3Qkd6U2pNcmtZWGdGRTRnQUN3TlUyZllZMHRBRTAvY0FDd1BVMmVaWTBzQUUwK1lBQ3dGRTJkYVkwckFFMDlVQUN3czVvNDJ4cFZBSnA0Z0FDZ0NrMmJjWTBwQUUwN01BQlF0U2JOdWtZVWdDWWRFQUNvVTFObVh2SWJGU3cyNUVBQXdERDFFdDhzS09rR3dQQUhJRmVwWjJDeUFwRDZoUU5BYWlsbllaSUNZUGdEd0NhcFp1TFFDNERoRHdCM2wySTJEclVBR1A0QXNIWERucEZES3dDR1B3QnMyekJuNVZBS2dPRVBBRHRtV0RPekVUY0NBZ0NHcS9ZQzROTS9BQ3pOTUdabnJRWEE4QWVBblZQM0RLMnRBQmorQUxCcjZweWxyZ0VBZ0F6VjhpQ0N4VmNkNmRNL0FGU2tkK3FsbGMvcnlqY0FoajhBVkt1TzJWcHBBVEQ4QWFBZVZjL1lYcFYvbU9rUEFLT2hzZzNBZ2svL0FGQ3JLbWR0SlFYQThBZUE0YWhxNXZveFFBREkwQzRYQUovK0FXQzRxcGk5TmdBQWtLRmRLZ0ErL1FOQUdyczZnM2U2QUJqK0FKRFdyc3hpcHdBQUlFTTdWUUI4K2dlQVp0alptV3dEQUFBWlduSUI4T2tmQUpwbFoyYXpEUUFBWkdoSkJjQ25md0JvcHFYT2FCc0FBTWpRRGhjQW4vNEJvTm1XTXF0dEFBQWdROFdPL0taNW4vNEJZR1NNbjNycGR1ZTdEUUFBWkVnQkFJQU1iWGRGTVAvS0k2ei9BV0RFako5MjJUWm52QTBBQUdSb213WEFwMzhBR0UzYm0rRTJBQUNRSVFVQUFESjBud1hBK2g4QVJ0dTJacmtOQUFCa1NBRUFnQXh0dFFCWS93TkFPOXpYVExjQkFJQU1LUUFBa0tGN0ZRRHJmd0JvbDYzTmRoc0FBTWhRNzU2LzRPTS9BTFNmRFFBQVpPaHVCV0RPK1g4QWFLVjd6bmdiQUFESWtBSUFBQmxTQUFBZ1E3OG9BTTcvQTBDN2JUbnJiUUFBSUVNS0FBQmtTQUVBZ0F3cEFBQ1FvU0lpWXU0VkQzY0JJQUJrWXVJZi83T3dBUUNBRENrQUFKQWhCUUFBTXFRQUFFQ0dGQUFBeUZBdklzS1BBQUJBWG13QUFDQkR4YXg3QUFCQWRtd0FBQ0JEQ2dBQVpFZ0JBSUFNS1FBQWtDRUZBQUF5cEFBQVFJWVVBQURJa0FJQUFCbFNBQUFnUXdvQUFHUklBUUNBRENrQUFKQWhCUUFBTXRUektFQUF5RTh2U2hVQUFITGpGQUFBWkVnQkFJQU1LUUFBa0NFRkFBQXlwQUFBUUlZVUFBRElrQUlBQUJsU0FBQWdRd29BQUdSSUFRQ0FEQ2tBQUpBaEJRQUFNcVFBQUVDR0ZBQUF5SkFDQUFBWjZwV3BFd0FBUTJjREFBQVpVZ0FBSUVNS0FBQmtTQUVBZ0F3cEFBQ1FJUVVBQURMVWk5SVBBZ0pBYm13QUFDQkRDZ0FBWkVnQkFJQU1LUUFBa0NFRkFBQXlwQUFBUUlZVUFBRElrQUlBQUJucXVRMFFBT1RIQmdBQU10UkxIUUNXWXZKTjc0dk9JVWVsanRFT2cwSEVvQjlSRGlJR2d5Z0gvWWlGdVlpRnVTZ1g1aUxtNXlMbVo2T2MzUkF4c3lISzZRMVJ6cXlQMkxndXlnMjNSN24ramlqWDNSN2xoanVpdk9QbWlNWDUxSzhJV0FJRkFITFY2V3o2NTc4VUVSRlRLMzc1MzVlaUxLUGNjR2VVZC93OHlqdHVpdkxXbjhiZzVwOUVlZE4xbS83enRwOXVLaHhBWXlnQXdLNHJpaWhXcm9waTVhcUlOUSs1OS8rL09CK0RHNitOd1EwL2lQSm5QNHpCVDY2T3diWGZpWEo2M2ZDekFoR2hBQUREMEJ1UHpnRVBpczRCRDdyYkw1YzNYeC85YTYrTXdRLy9Nd2JmdnlRR1A3c21VVURJandJQUpGUHN0U1o2ZTYySmVQUXpJaUtpWEg5N0RMNzN6ZWhmK2RYb1gzbFJsSGZkbWpnaHRKY0NBRFJHc1hMUDZCNzExT2dlOWRTSXNvekJkVmRGLy9Jdnh1SWxuNG55cHV0U3g0TldVUUNBWmlxSzZLdzlMRHByRDR1eEUxNGJnNTk4TC9vWFh4Q0xYLytrelFCVVFBRUFSc0xtYXdqR1RucGQ5TC85NVZqOHlyOUYvNHF2YnZveFJtREpGQUJndEhTNjBYMzRNZEY5K0RGUjNueDlMRno0Z1ZqODJpYzMzY01BMkdIdUJBaU1yR0t2TlRIK1cyK0pxYmRmR0dOUGUwbkUyRVRxU0RBeUZBQmc1QlVyOW9peGs5OFFVMjg3UDNySC9FWkVwNXM2RWpTZUFnQzBSckg3L1dQOE4vOGtKdi84WDkweUdyYWpGNlhuQVRKQ2ZMdXlBenI3SFJ5VGIzcGZMSDc5M0ZqNHlQOXh4MEhZQ2hzQW9MVjZSejg3SnYvcXJPZys5UEdwbzBEaktBQkFxeFY3ckk2SjE1OFNZeWYvd2QwZWZnUzU2OW1vTWtwOHY3S3p4cDcra3VnY2RGak1uZnJHS05mZmtUb09KS2NPQTlub1B1aVJNZm5tRDBWbnJ6V3BvMEJ5Q2dDUWxjN3FBemFWZ0xXSHA0NENTU2tBUUhhS0ZYdkU1QitjRnAwREQwMGRCWkpSQUlBc0ZjdFd4dVFmL21OMERuaFE2aWlRaEFJQVpLdFl0bHRNdnY2VUtGYnRuVG9LREowQ0FHU3QyR04xVEw3K1BWRk1MazhkQllaS0FRQ3kxOW4va0JoLzhWK2tqZ0ZEcFFBQVJFVHZVVStQM3BPZm56b0dESTBDQVBCZkpsN3dwdWpzc3paMURCZ0tCUUJnczdHSkdQK2R2NHdvaXRSSm9IWUtBTUFXdWdjZkVXTlBlbDdxR0ZBN0JRRGdIc1pPZkYwVVV5dFN4NEJhS1FBQTkxQ3MyQ1BHbnZtSzFER2dWZ29Bd0ZhTUhmZWJVZXkrT25VTXFJMENBTEExdmZFWWU5cUxVNmVBMnZROFh4MWc2M3BQZWw3TWYrcjBLRGZlbFRvS1ZNNEdBT0ErRkJQTG92ZTRFMUxIZ0Zvb0FBRGJNUGJFazFOSGdGb29BQURiME5sbmJYUVBlVVRxR0ZBNUJRQmdPM3FQT2o1MUJLaGNMMHFYQVFKc1MrL0lZMlB1UTIrTktBZXBvMEJsYkFBQXRxUFk3WDdSUGZpSTFER2dVZ29Bd0E3b0h2NjQxQkdnVXIzVUFZQ0lEUzkvZU1TZ1g4OGYzaHVMb2pzVzBkdjBUN0ZzdHloVzdoSEZpbFZSckZ3Vnhlb0RvclBYQWRGWmZVQjA5ajBvWW15aW5od2pybmZvMFRIL2lmK2JPZ1pVUmdHQXRsdGNpSEp4SVdKdTAvOHM3N28xNHNiNytMM2RYblQyUHlTNkQzeFlkQTk1UkhRZituZ1B4Zmt2bmJXSFJyRnN0eWluMTZXT0FwVlFBSUJmNmkvRzRMcXJZbkRkVmJId2hZOUdkSHZSZmRCUjBYdjBNMlBzVWNkSGpHZThIU2c2MFhuZ1E2Ti81VmRUSjRGS3VBWUF1Ry85eGVoZjlZMllPK1BQWXVNYmo0MzVqLzE5bEJ2dVRKMHFtZTVCaDZlT0FKVlJBSUFkVW02OEsrWXZPQ09tLy9qNG1QLzArK3U3WnFIQk9nYzlOSFVFcUl3Q0FDeEpPYk1oNWovK2pwaDUyNHRqY090UFU4Y1pxdTcrQjZlT0FKVlJBSUNkMHIvbTJ6SHpQMCtPL2c4dlN4MWxhSW85OTQxaVlpcDFES2lFQWdEc3RISm1ROHorL2F1aS8vMXZwWTR5SEVVUnhUNXJVNmVBU2lnQXdDNHA1NlpqOXQyL2w4M3BnTTVlYTFKSGdFcjBQQWtBMGh2MTkyRTV2UzVtVDNsRExIdnpoeUo2NDZuajFLcFl0ZmZJZjcwZ3dnWUFxRWovdXUvRy9JVWZUQjJqZHNXcXZWTkhnRW9vQUVCbDVzLzd4MDEzR215eHpoNTdwWTRBbFZBQWdNcVVjOU14LzVsL1RoMmpYaXQyVDUwQUtxRUFBSlZhK01wWkVmTnpxV1BVcHBoYW1Ub0NWRUlCQUNwVlRxK0xoVzlla0RwR2JZcGxDZ0R0b0FBQWxWdTg3SXVwSTlUR2pZQm9Dd1VBcUZ6L08xK0xXRnhJSGFNZXZiSFVDYUFTQ2dCUXVYSnVPdnJYWHBFNlJqMjZDZ0R0b0FBQXRlaGZmM1hxQ1BYbzlsSW5nRW9vQUVBdEJ0ZGRsVHBDUFRKOERETHQxSXZTVFMwaHViS010cjBYQnorN0puV0VlaXpNdCs1clJaNXNBSUJhRE82NEtYV0VlaXkwOXg0SDVFVUJBR3BSM25WTHhHQ1FPa2JsU2dXQWxsQUFnSG9NQmxGdXVETjFpdW90ektkT0FKVlFBSURhbEF1enFTTlVycFdsaGl6MVhNb0M2YlgyZmRqQ1p3SU03cnFsdlY4dnNtSURBTlNtbFJ1QWxqL3VtSHdvQUVCdGlrNzdicG96dVBPVzFCR2dFZ29BVUoveGlkUUpLbGNxQUxTRUFnRFVaNng5QldEdzgydFRSNEJLS0FCQWJZcko1YWtqVktzc1kzQmpTKzl3U0hZVUFLQVd4Y1JVRkZNclVzZW8xT0MybjBVNU41TTZCbFJDQVFCcVVhemFPM1dFeWcxdStFSHFDRkFaQlFDb1JXZlBmVkpIcUZ6L0p5MTl4REZaVWdDQVduVDJQeVIxaE1yMXYvZXQxQkdnTWdvQVVJdnVtb2VramxDdC9tTDBmM2haNmhSUUdRVUFxRVYzN2FHcEkxU3FmODBWVWM2Mzc4Nkc1RXNCQUNyWDJYT2Y2RHpnVjFMSHFOVGkxUmVuamdDVlVnQ0F5dlVlOXNUVUVTcTNlT25uVWtlQVNpa0FRT1Y2UnowbGRZUktEVzYrUHZyWFhaVTZCbFJLQVFBcTFkbjd3T2c5NURHcFkxUnE0ZUlMVWtlQXlpa0FRS1hHZi8yRkVVV1JPa2FsRmk3K2RPb0lVTGxlbVRvQkxFRmJ2MS9iOHJvNjk5czN4cC84dk5ReEt0WC8wZVhSZHdkQVdxZ1haVnYrNmlFUExmMStMY3RvdzN0eDh1UTN0TzRKZ0hNWGZxQVZYeHU0SjZjQWdFcU1QZUs0R0h2ME0xTEhxTlRndGh0ajRadi9uam9HMUVJQkFIWlpaL1grTWZXeXYwa2RvM0x6bi8xd3hLQ2ZPZ2JVUWdFQWRrbG4xZDZ4L0kzL0ZNWFV5dFJSS2pXNDgrYVkvL3hIVXNlQTJpZ0F3RTdyck40L2x2L3hQMGRucnpXcG8xUnU3aFB2ZHV0ZldxMlhPZ0F3bXNhT1BEYW1YdmJXS0phMTY1Ti9SRVQvaHUvSC9FVm5wNDRCdFZJQWdDWHByTm83SmsvKy9SaDc3SE5TUjZuTjdFZmVIbEVPVXNlQVdpa0F3QTdwN0xsUGpQLzZDMlA4S2I4VnhmaGs2amkxbWYvaW1iRjQxZGRUeDREYUtRREFmU3JHSjZOMzJHTmo3TEhQaWJFamZ6MmkwMDBkcVZhRFcyNkkyWS8rYmVvWU1CUUtBUEJMdmZIb3JqMDBlZzk4V0hRZi9Lam9IWFowcXovdDMwMDVpSm4zdlNYS3VlblVTV0FvRkFCb3UyNHZpdDVZUkc4c29qc1d4Zkxkb3JOaVZSUXJWMFd4Mi8yaXMzci82T3g5WUhUMlhoUGRmUTdhOVBzeU5QdnhkOGJpOXk1SkhRT0dSZ0dBQnRqOWZkOU9IU0ZyQzE4L0wrYk9mMS9xR0RCVTdnTUFaSzEvelJVeGZjYWZwNDRCUTZjQUFOa2EvT3lhMlBpdTEwUXN6S1dPQWtPbkFBQlpHdHg0Yld4NCswdWpYSGQ3NmlpUVJNOURMb0hjREg3KzQ5anc5cGZHNEs1YlUwZUJaRndFQ0dTbGY4MjNZOE83WGhmbHV0dFNSNEdrRkFBZ0d3c1hYeERUcDc4NVN1ZjhRUUVBTWxDV01YdmVhVEY3MWo5RWxFNThRb1FDQUxSY3VlNjJtRDc5emJGd3hVV3BvMENqS0FCQWF5MWMvcVdZZnQ5Ym9senZTbis0SndVQWFKMXk0N3FZK2ZnN1l2NkxaNmFPQW8ybEFBRHRVWll4ZjlGWk1mT3hkL2pVRDl1aEFBQ3QwTC8yeXBqKzBGdWpmNDNuS3NDTzZMa2lscEhpMjVWNzZGLzMzWmc5NXoyeGNPbm5VMGVCa1dJREFJeWtUWVAvbEZpNDlIT3BvOEJJVWdDQTBkSHZ4OEtsbjQyNXovMi9XTHo2a3RScFlLUXBBRURqRGU2NEtlYS8vRzh4LzRVelkzRG56YW5qUUNzb0FFQWpsUnZ1aklWdlhoanozemcvRnIvM3pZaHlrRG9TdElvQ0FEVE8vRVZueCt6SC90N1QrcUJHQ2dEUU9PT1BQekhHSC9lYzZQLzRxcGkvK0lKWStJL3pZM0Q3ejFQSGdsWlJBSUJtS2pyUlBlandtRHJvOEpoNi9oL0c0bmYvSStZdS9HQXNYUDRscHdPZ0FqMC9WZzAwWGxGRTc5REhSTy9ReDhUZ3B1dGo1cFB2amZtdm5hc0l3QzdvcEE0QXNCU2R2ZGZFOHBlL0xYYjdtN05qN05lZWxEb09qQ3dGQUJoSjNmMStOVmE4NGIyeC9IWHZqTTRlZTZXT0F5TkhBUUJHMnZoUlQ0M2Qzblp1akQvNkdhbWp3RWhSQUlDUlYweXRqT1d2L3J0WS9ySzNSakUrbVRvT2pBUUZBR2lOOFNlY0ZDdi85TVBSMlhQdjFGR2c4UlFBb0ZXNkJ6NGtWdjc1bWRFOTZQRFVVYURSRkFDZ2RUcDdySTZWZjNSRzlCNzh5TlJSb0xFVUFLQ1Zpc25sc2VJUFRvdXhoejQrZFJSb0pBVUFhSzFpZkRLVy85NjdiUUpnS3hRQW9OV0tzWWxZOGZyM1JIZnRZYW1qUUtNb0FFRHJGVk1yWXVVZm5oYWQrKytYT2dvMGhnSUFaS0ZZdVdlcytQMVRvcGhjbmpvS05JSUNBR1NqdS8vQnNmeFZmeHRSK0tzUHZBdUFySXc5L01reCtleFhwbzRCeWZXaTlFQmdJQzlUSjcwMkZyLy9yVmo4N24ra2pnTEo5SXgvU08vMjN6MDhvdC9mdVgrNTZFUXhOaDdSRzR0aWZDcUszZmFNem03M2k4NGVxNk96NzBIUjNmZUIwZDN2VjZPN3o5cEtNNCswb2hQTFgvMTNzZTdQVG96QlhiZWxUZ05KOUZJSEFIWlJPWWh5ZmpaaWZqYks2ZlVSZDk0Y1c2c1N4Y3BWTVhid2tkRTc3T2dZZjhSeDBWbVY5LzN5Tzd2ZlA1YS85SzlqL1R0Zmt6b0tKT0VhQU1oRXVmNk9tTC8wY3pIOXdiK0pPOTl3VEt6N3E5K0l1YTk4WWxONXlOVFlFY2ZFeEpQK1crb1lrSVFDQURrcXkxajgwZVd4OGZRL2pUdC8vMGt4Yy9ZcFVjNXVUSjBxaVdXLytTZnVEMENXRkFESVhMbHhYY3ljOWU2NDg0MVBpYm5QZnpSeXV6QzRtRndleTMvM3IxUEhnS0ZUQUlDSTJIU0tZT08vL0dXcy85OHZpY0V0TjZTT00xUmpoeDBkRTQ4N0lYVU1HQ29GQUxpYmhhc3ZqcnYrNHVSWStNN1hVMGNacW1Vdi9LTW9WcTVLSFFPR1JnRUE3cVhjZUZlcy83dVh4OXdYejB3ZFpXaUtsYXRpMlF2ZWxEb0dESTBDQUd6ZG9COGJ6L2lMbUwzd0E2bVRETTNFNDArTTNxLzhXdW9ZTUJRS0FMQk4weDkrVzh4KzlzT3BZd3hIVWNTeTMzNUxSRkdrVGdLMVV3Q0E3WnIrMFArSytXOTlObldNb2VnZGRIaE1QUEc1cVdOQTdSUUFZUHZLUVd3ODlVMnhlTTIzVXljWmlxbVQzK0N4d2JTZUFnRHNrSEorTmphOCsvVlJycjhqZFpUYWRYYTdYMHcrODJXcFkwQ3RGQUJnaHcxdS8zbHNPUFdORWVVZ2RaVGFUVDc5cGRIWlkzWHFHRkFiQlFCWWtvVXJ2eGF6NTUrUk9rYnRpdkhKbUhydTc2V09BYlZSQUlBbG0vN0V1Nkovdy9kVHg2amR4Qk5PaXU2K0Qwd2RBMnFoQUFCTHQ3Z1FHMDc3bzRqK1l1b2s5ZXAwWStxazE2Vk9BYlhvNWZYWUQwWmRXNzlmUi9GMUxWNS9kY3g4K295WWV0YkxVMGVwMWZpam5oNmRUNTZheGNhRHZOZ0FBRHR0NXB4VDJ2L2dvS0tJWmE0Rm9JVVVBR0NubGZPenNmR0Q3WCtVN3ZnampvM2Uyc05TeDRCS0tRREFMcG0vL01zeGYvbVhVOGVvM2RTSnIwMGRBU3FsQUFDN2JQcWpiNC9vOTFQSHFOWDRFY2RFYjgyRFU4ZUF5dlNpSE1YTGo2Qmx5akpHK2IzWS8ra1BZL2FMWjhia3NTOU1IYVZXVXllK0p0YS82MytramdHVnNBRUFLakh6aVhkSE9UdWRPa2F0eG84OExyb0hISkk2QmxSQ0FRQXFNVmgvZTh4ZStJSFVNZXBWRkxIc2hOZWtUZ0dWVUFDQXlzeDgrdjFSVHE5UEhhTlc0NDk4YW5UMys5WFVNV0NYS1FCQVpjcU42MkxtZ245T0hhTmVSU2VtbnZQcTFDbGdseWtBUUtWbVAvTXZVVzVjbHpwR3JTWWVjM3gwOXowb2RRellKUW9BVUtseVprTUcxd0owWXVvNXIwcWRBbmFKQWdCVWJ1WXpINGh5WmtQcUdMV2FPUHBaMGQxclRlb1lzTk1VQUtCeTVmUzZtUDMzRDZlT1VhOU8xeGFBa2FZQUFMV1l1ZUNNMXQ4WFlPSnhKMFJuOWY2cFk4Qk9VUUNBV3BRYjdvelp6MzhrZFl4NmRic3g5ZXhYcEU0Qk82VTN1amNmaGZabzYvdHc1dnozeCtSeEw0cGlmREoxbE5wTVB1RzVNWDNPZTJOdzI0MnBvOENTMkFBQXRSbXN1eTFtdi9DdnFXUFVxOXVMWmM5K1plb1VzR1FLQUZDcm1VK2RIdVhDWE9vWXRacDQ0bk9qczJydjFERmdTUlFBb0ZhRE8yK0p1Uzk5UEhXTVdoVzk4VmoyTE5jQ01Gb1VBS0IyMCtlZEhyRzRrRHBHclNhZWZISjA5bGlkT2dic01BVUFxTjNnOWh0ajlpdG5wWTVScTJKc0lxYWUrZDlUeDRBZHBnQUFRekZ6N21rUi9YN3FHTFdhUE9ZRjBkbnRmcWxqd0E1UkFJQ2g2Ti82MDVqOTZqbXBZOVNxR0orTXFXZThMSFVNMkNFS0FEQTBNK2VlR2pGbytSYmcyQmRHWitXcTFERmd1eFFBWUdqNk4xMGZjOS80Vk9vWXRTb21wbUxxK0plbWpnSGJwUUFBUXpWOXpxa1I1U0IxakZwTkh2ZWlLSmJ2bmpvR2JKTUNBQXhWLzhacll1N2lDMUxIcUZVeHVUeW1udjZTMURGZ20zcFJ0dlV1NUxSVFM3OWZ5ekp5ZWk5T24zMUtURHpxK0lpaVNCMmxObE5QK2EyWU9mLzlVVTZ2U3gwRnRzb0dBQmk2L2cwL2lQbHZmVFoxakZvVnkxYkcxTk5lbkRvRzNDY0ZBRWhpK3V6M3BJNVF1Nm1uL1U0VVV5dFN4NEN0VWdDQUpCYXYrMjdNWC9hRjFERnFWU3pmTGFhZSt0dXBZOEJXS1FCQU1sbHNBWjcra2lnbWw2V09BZmZTeStleUkyaXVYTitIQzlkY0VmTlhYQlRqRDMxODZpaTFLVmJzRVpQSHZTaW16L3VuMUZIZ2Jtd0FnS1Ntei9xSDFCRnFOL1dNMzQxaWZDcDFETGdiQlFCSWF1RUhsOFhDVmQ5SUhhTlduWlY3eHVSeEwwd2RBKzVHQVFDUzIzaFcrNjhGV1BhTWwwVXhQcGs2QnZ5Q0FnQWt0M0QxeGJGdzlTV3BZOVNxcy92OVkvS1k1NmVPQWIrZ0FBQ05NSDMyS2FrajFHN1pNMThlUlc4OGRReUlDQVVBYUlqNTczd3RGbjc0bjZsajFLcXphaTliQUJwREFRQWFJNHN0d0xOZUh0RWJTeDBERkFDZ09lWXYvMUlzWG50bDZoaTE2dXk1VDB3OThlVFVNVUFCQUpvbGh5M0ExTE5mRWRIdHBZNUI1aFFBb0ZIbUx2dDhMRjUvZGVvWXRlcmUvd0V4K1lTVFVzY2djd29BMEN4bEdkUG50SDhMc096WnI0em9kbFBISUdNS0FOQTRjNWRjR0lzLy9VSHFHTFhxN25WQVRENzJoTlF4eUpnQ0FEUlBXY2IwT2FlbVRsRzdaYzk1VlVUSEZvQTBGQUNna2VhK2NYNzBiN3cyZFl4YWRmYzVNQ2FQZm1icUdHUktBUUNhcVJ6RTlDZHoyQUs4T3FMd1Z6SEQxOHYxT2VUUUpONkhXemZ6dFhOajJVbXZqZTVlYTFKSHFVMzNBUStNaVVjZkg3UGYrRlRxS0dSRzdRU2FhOUNQNlUrZWxqcEY3WmFkK09xSW9rZ2RnOHdvQUVDanpWeDBkdlJ2L1ZucUdMWHE3WGR3VER6eXFhbGprSmxlbEphUGpKQzJmcnVXWlhndjNvZkZoWmcrOTdSWStkSy9USjJrVnN0UGVFM01YZndaM3djTWpRMEEwSGl6WC9wNERHNy9lZW9ZdGVxdGVYQk1ISGxzNmhoa1JBRUFHcTljWElpTjUvMVQ2aGkxVzM3U2ExTkhJQ01LQURBU1pyOXdaZ3p1dWlWMWpGcjExaDRXRTBjY2t6b0dtVkFBZ0pGUUxzekY5SG1ucDQ1UnUyVW4yZ0l3SEFvQU1ESm1QdmZSR0t5N1BYV01XbzM5eXNOaS9HRlBUQjJERENnQXdNZ281MmRpK3RQdlR4MmpkcTRGWUJnVUFHQ2t6UHo3aDJLdzRhN1VNV28xZHZBUk1YNzRZMVBIb09VVUFHQ2tsTFBUTVhQQkdhbGoxRzc1U2E5TEhZR1dVd0NBa1ROOTRRZWpuRjZYT2thdHhoNTBWSXcvNU5HcFk5Qml4VTB2T3RodHB3QWdNellBQUpBaEJRQUFNcVFBQUVDR2VpNEFBSUQ4MkFBQVFJWVVBQURJa0FJQUFCbFNBQUFnUXdvQUFHUklBUUNBRENrQUFKQWhCUUFBTXRTTDBxMkFBQ0EzTmdBQWtDRUZBQUF5cEFBQVFJWVVBQURJa0FJQUFCbFNBQUFnUXowL0JBZ0ErYkVCQUlBTUtRQUFrQ0VGQUFBeXBBQUFRSVlVQUFESWtBSUFBQmxTQUFBZ1F3b0FBR1JJQVFDQURDa0FBSkFoQlFBQU1xUUFBRUNHRkFBQXlKQUNBQUFaVWdBQUlFTzlLTXZVR1FDQUllc1ovd0NRSDZjQUFDQkRDZ0FBWkVnQkFJQU1LUUFBa0NFRkFBQXlwQUFBUUlZVUFBRElrQUlBQUJsU0FBQWdRd29BQUdSSUFRQ0FEQ2tBQUpDaHpnTSs4cU1pZFFnQVlIZ2U4SkVmRlRZQUFKQWhCUUFBTXRTTGlDaFRwd0FBaHNvR0FBQXlwQUFBUUlZVUFBRElrQUlBQUJucVJFVHM1MTRBQUpDRnpUTy85NHRmS2Ywc0FBRGt3aWtBQU1pUUFnQUFHVklBQUNCRHZ5Z0ErMzMwR2hjQ0FrQ0xiVG5yYlFBQUlFTUtBQUJrU0FFQWdBemRyUUM0RGdBQTJ1bWVNOTRHQUFBeXBBQUFRSVo2OS93Rk53UUdnUGE3MXdaZ2Y5Y0JBRUNyYkcyMk93VUFBQmxTQUFBZ1Exc3RBRTREQUVBNzNOZE10d0VBZ0F3cEFBQ1FvZnNzQUU0REFNQm8yOVlzdHdFQWdBd3BBQUNRb1cwV0FLY0JBR0EwYlcrRzJ3QUFRSWEyV3dCc0FRQmd0T3pJN0w3WHc0QzJxdlNJSUFCb0U2Y0FBQ0JETzFRQTl2L1hhNTBHQUlBUnNLTXplOGRPQVVTRWt3QUEwQjQ3ZkFyZ0FGc0FBR2kwcGN4cTF3QUFRSWFXVkFCc0FRQ2dtWlk2bzIwQUFDQkRTeTRBdGdBQTBDdzdNNXR0QUFBZ1F6dFZBR3dCQUtBWmRuWW0yd0FBUUlaMnVnRFlBZ0JBV3JzeWkzZHBBNkFFQUVBYXV6cURuUUlBZ0F6dGNnR3dCUUNBNGFwaTl0b0FBRUNHS2lrQXRnQUFNQnhWemR6S05nQktBQURVcThwWjZ4UUFBR1NvOGsvdDE3L2dvTExxUHhNQWNyZW00azE3NVJ1QXFnTUNRTzdxbUsyMW5BSlFBZ0NnR25YTjFGNGRmMmhFUkpUT0JBQkFVOVYyRWVDYU0zOXNDd0FBdTZET1dWcnJUd0VvQVFDd2MrcWVvYlgvR0tBU0FBQkxNNHpaNlQ0QUFKQ2hvUlFBV3dBQTJESERtcGxEMndBb0FRQ3diY09jbFVNOUJhQUVBTURXRFh0R0R2MGFBQ1VBQU80dXhXeE1jaEdnRWdBQW02U2FpY2wrQ2tBSkFDQjNLV2RoMGg4RFZBSUF5RlhxR1pqOFBnQ3BEd0FBREZzVFpsL3lBSnRkOS95MW5oNEVRT3NkMklEaEg5R0FEY0JtVFRrZ0FGQ1hKczI2eGhTQWlHWWRHQUNvVXRObVhLTUtRRVR6RGhBQTdLb216cmJHRllDSVpoNG9BTmdaVFoxcGpTd0FFYzA5WUFDd281bzh5eHBiQUNLYWZlQUFZRnVhUHNNYVhRQWltbjhBQWVDZVJtRjJOVDdnbHR3ckFJQW1HNFhCdjFuak53QmJHcVVEQzBCZVJtMUdqVlRZemE1NzNvRTJBUUEweG9FZnUyN2s1dW5JQmQ2U0lnQkFTcU00K0RjYnFWTUE5elRLQng2QTBUYnFNMmlrQzBERTZIOEJBQmc5YlpnOUkvOEN0dVNVQUFCMWFzUGczMnprTndCYmF0TVhCb0JtYWR1TWFkV0wyWkp0QUFCVmFOdmczNnlWTDJwTFAxWUVBTmdKYTFzNitEZHIxU21BclduN0Z4Q0E2dVV3TzFyL0FyZGtHd0RBdHVRdytEZkw1b1Z1U1JFQVlFczVEZjdOc252QlcxSUVBUEtXNCtEZkxOc1h2aVZGQUNBdk9RLyt6YkkvQUZ0U0JBRGF6ZUQvSlFmaVBpZ0RBTzFnNkcrZGc3SWRpZ0RBYURMNHQ4M0JXUUpsQUtEWkRQMGQ1MER0SkdVQW9Ca00vWjNqb0ZWQUdRQVlMa04vMXptQU5WQUlBS3BsNEZmUEFSMENoUUJnYVF6OCtqbkFpU2dGQUpzWTltazQ2QTJsSUFCdFljQTMwLzhIUzZtUFZFODJPNlVBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIn1dfQ==">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACAUlEQVR4nM2XO2gUURSGv7uZGd0loJVaSDYaRBAkMZrCyoBikd5EVEQU8VnYCKa1EOx9pJFo5SOd4KsTKzFRLBS0MA8JAR8oIY81u7P3WLh7dya7wtyEzM0PAzP/nDn/P+fO4c5RNIBc6JJG/HKhbg6rOi56oc/vWRHhxcjcGjG65qR8bncq4lU03X6rjIHwbGeq4lV4A++UB+BEvQJVPLPLpT6eiFN9PLfyq6ICzg3YBB84RtB3OU6KIH/mkKkvhK+fEL4aAq0tDFhVoEGsUqhsM6qtnaCtHbUpT/H+9cQZMyJC8qP2YPnzCLOndjJ3cS+lF3cN7+/rhWBt4pwZqbxXkqNRPXRhloWnd2qk58P6DYlzWi3B4lhzLTESPf2zLvZ/WHIXCP9KqLLNBD0nDV96/xI9P5M4j1UXRGO97V2sG/wYuakpvnlO4d5Vq71lWUsQh0KtyZmPKymsuiBag/DTML9O7GD6Sg/h2AdQCr+jm9zpaxZdJUtvQwFEa8KpUWZuXEJKCwAEnfvxO7rTa0MByj8mKTwbNHzuSD/i+Yly2lUg3m+xe/OPB9C/vwPQtLGF7MHjiXKqb0e3Of4hcanOqtiOnRtwKl+ZCyYPb3XiY/OD0cpc4HAZzGj2tW9Lqi5aHo7VRrMqJnpbUzGRfzReP5xGMX4ovyJGWocm6vT+Aga59DthS8pdAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAKBklEQVR4nO3daYxV5RkH8P8599xtZmAQZLEjDLK3hbAIDS1Wa6WoQEdCS6GSEAVFlnQj2ijp8qGmaUzTaBvcUGltqAuioyCUYIxF2k7TorULJiDqIFghDDjMzJ27ntMPBMIyA3fmPPe+y/3/kvNhmOG5D2f+8/De954514EGgtXTAtU9UHjOur87yntQ8aD+qqkMcAVwH/5H2fNVtgdkiCtbucJd0gdhiKkrpQx3SQozyFSMUgTblS7IMFOxSpEVsZ+QAoNMIUSEprXIhGaYKSypDIX6qWCQqRTCTOte/8XCyqsZZiqZyCN7epXNXi05GGYqtd5mrMeBZpipXHqTtR6N9TzDTAp4PVh+FD2hGWZSpSfZKyrQDDOpVmwGLxlohpl0UUwWxV/6JlLpoovt/IopnM6kHe/Rt7rNbbefyDHMpLFoN6HmkoOs0mWgOZ1Jd91l9IJAM8xkiq6yyiUHWeWcQHM6k2nOz6x39gdMM5nunEAjYKTJbGeWHNm7JjPNZKSzs8snhWQVBpqs4gJcbpD5TmfYA7i7QfbgkoOswkCTVZzM8klccZA1OKHJKh7HM9mEE5qswkCTVRhosgoDTVZhoMkqXsBroMkinNBkFQaarMJAk1UYaLIKA01W4bUcZBVOaLIKA01W8XhzGbIJJzRZhYEmq1TkLkfiJ8/DHTq2vA/q+0AhhyCfA3IZBKmTQMdJBB2tCI5/gqDlY/jHDiM4tA/+kYNA4Je3P0t4l/4SEuG6gBuHE40DyRo4fQd0/7WZTvgH30Xh3SYU9jbBf//fDHiRGGgdxZNwR0+BO3oKog2rEHx6FPm/bUN+12YERw+q7k5rXEMbwOk3CNEbb0Py/pcRX/4A3CFXqW5JWwy0SRwXkWk3IvHTTYjOWw14UdUdaYf70CbyoojOWY7I2GnIrPsBgrbjqjvShhvg1M0aK+mwhTtqMuJrfw/UXq78nOpycMlhOHfgUCTWPA4nXqW6FS0w0BZw60YhtuiHqtvQAgNtCe/L8xEZ9wXVbSjHQFskNv97qltQriJf+raVO2IC3JGTUDjwT9WtKMMJbRlvRoPqFpTiPnQYvo/2Oyde/GuicTiJKjjJGjhDhiNSNxqR8TMQGTsVcOTniTfxOmQq+HvKazlKLZdBkMsgaDsBHP0IhX+9CWx/Cs5lgxH/xvfhfXGu6MM5tQPhDq6Hf6RZtK4puORQJDhxBOkn7kNmw4/Fa7v1nxOvaQoGWrHc7kZk/7hBtKY7aKhoPZPwpe+QJPrJvroeQWe7WE/OgCuUn2NVBye0BoJUG/J7XhOr5ySqxWqZhoHWRGH/Hrli8aRcLcMw0JrwD78nV6xQkKtlGO5DhyV0/oL2VpE6AE79Am6Ffl85oTURZFJytVJtYrVMU5HXckj+m6VqOckaoUqA33pMfDfHFJzQmnCqa8Vq+c17xWqZhoHWRETqxjdBgMIH/5GpZSAGWhORsVNF6hQO7RN9kcY0DLQGnL79EZ18g0it3J9fFqljKgZaA/FbVgOxePhC+Rxyf9kSvo7B+MaboQQIe/5iMxcjdv1CkW6yu1+CX+H36OD10Iq4l9chsfBuRKfOEqkXtB1H+oUHRWqZjIEuNS8GJ1ENp6oG7hUjELlyDLwJ18AbczXgOGIP0/mHXyDokHu10VQMdBhuBLUb/qu6C2S2PIZc06uq29ACnxQaLvvGJqRf/LXqNrTBCW0qv4D05oeQ2fak6k60UpHXcpjOb/kYqcfvRX6f4DXUluCENkjQ0Yr01vXIvLYRyGdVt6MlBtoAhcP7kd3diOyuzRV9aWgxeIG/zvJZdG5+CJkdTwN+5f4WSk9wl0NnXgzJhfeg9sE3EJ9zR0X/8muxeBsDAzh9ByC5YA36/HwrvM9/Sfn50/nghDaI238wau55AomGFapb0RYDbaDk/O+i6tZ7VbehJQbaUPFZS5CYvUx1G9phoA2WXLAG0UlfUd2GVrgPHYZfwImlEy78czcCJ1kDt89liAwdg8jISYhNnw233yDZx3ccVC+7Hyd/NA9+6zHZ2oZyWpaMM/GJfyi1P3sJkWHjwhfyCzh++/jivtZxEZs+B1WL7hYPdu6dXWj71V2iNU3FJUe5BD6yf92C1rUNyO9/W7R0dOK1iE39mmhNUzHQZRZ0tKLtgaXioa5avBZOLCFa00QMtAJBNo3233wH/vFPxGq6/YcgcfPtYvVMxUAr4re2oGP9faI1EzcvFb0Dk4kYaIVye5uQefNFsXpOsgbJuXeK1TNRRV7LIbmtE7aPjud+iSDdIdZPfOZiOH36Kz+/qg5OaMWCthPo3L5BrJ4TS1T0WtpFEKDiDkkC/aS3P3XqfQyFJG74NpyqPurPs4KDE1oDQTqFzh2/FavnJKqRnLVErJ5JGGhNpHduPPVWEkISs5aI3kTdFAy0JoLOdqR3bhSr51T3RWLmrWL1TFGRuxySJPtK7fgdgrTce60kbroNiCWUn+9yHpzQGgnaP0X69WfF6rl9+iPx1UVi9UzAQGumc/uTCHIZsXrJ2cvgeDGxerpjoDXjt7Yg86cXxOq5/QYift03xerpjvvQYZWgv9TW9UAhL9Zi1dw7ADei/ryX4eCE1pDf8j+kdzeK1XMHfAaJa+aJ1dMZdzlCKlWPqVceE71bUvLryxG4EeXnvtQHJ7SmCkcPItO0TaxeZHA94tNni9XTFQOtsY5XHoXkmr+6YYXo22DoiIHWWOHwe8js2SlWL1I3CvFpMm9SpCsGWnOpxkdE61U1rBStpxs+KQyp1L3mmvci+84usX69+s8iNvl65d+DUh28P3RYZTh/HY3rEJt4rVi9qltWIvPW62L1dMIlhwFy+99Gdm+TWL3oyImIjZ8hVk8nDLQhUo0Pi9arnrdKtJ4unCOLR3PNQdbghCar8H0KySqc0GQVBpqswn1osgonNFmFgSarcJeDrMIJTVZhoMkqDDRZhYEmqzDQZBUv4AsrZBFOaLIKA01WYaDJKgw0WYWBJqvwWg6yilv3zAG7b3ZGFaPumQOOB6AsN0shKgeuockqDDRZ5cz6+dCiEVx3kLGufPZ9B+CEJssw0GSVM4E+PbKJTHN2djmhySreOR9xP5oMd8Ey46OFVzHVZIyhz31wToa55CCrXBDo8xNPpKuustrlhGaoSXfdZZRLDrJKt4HmlCZdXSyblwztQe56kEaGXWLQehf7JADuTZNRLrmGHvb8h1x6kBaKyWJRTwoZalKt2AwWvcvBUJMqPclej7btGGoqt55mrlcBbf7WcD5TpJKr78UA7dULK715IKKe6G3Gev1KIUNNpRImWyKhbF5QzyUIhVa/qTl0HkWu5ZBohCqbVIbEg8hpTT0hPQxLMlk/ZKipCMNL8D97SZcKDDZ1pRRBPq1sa1+Gu7KVMsRnU/JkjuGuDOUK8dm02J1gwO2gIsDn+z+MC5Z2W4OxUwAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Raasta">
+<meta name="theme-color" content="#FF6B35">
+<script src="https://accounts.google.com/gsi/client" async defer onload="onGsiReady()"></script>
+<style>
+  :root {
+    --accent: #FF6B35;
+    --accent-dark: #E0551F;
+    --ink: #1B2430;
+    --ink-soft: #5B6472;
+    --paper: #FDFCFA;
+    --card: #FFFFFF;
+    --line: #E8E4DE;
+    --bg: #F6F3EF;
+    --flight: #2E86AB;
+    --hotel: #6A4C93;
+    --cab: #F2A541;
+    --meeting: #2A9D8F;
+    --other: #8D8D8D;
+    --danger: #C1440E;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .app { max-width: 900px; margin: 0 auto; padding: 20px 16px 80px; }
+
+  /* Header */
+  header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 0 20px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand .logo {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+  }
+  .brand h1 { font-size: 22px; margin: 0; letter-spacing: -0.02em; }
+  .brand .tagline { font-size: 12px; color: var(--ink-soft); margin-top: -2px; }
+
+  button {
+    font-family: inherit; cursor: pointer; border: none; border-radius: 10px;
+    padding: 10px 16px; font-size: 14px; font-weight: 600;
+  }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-secondary { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+  .btn-secondary:hover { background: var(--bg); }
+  .btn-ghost { background: transparent; color: var(--ink-soft); padding: 6px 10px; font-weight: 500;}
+  .btn-ghost:hover { color: var(--ink); }
+  .btn-danger { background: transparent; color: var(--danger); padding: 6px 10px; font-weight: 500; }
+
+  /* Trip list / home */
+  .trip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 6px; }
+  .trip-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 16px; cursor: pointer; transition: box-shadow .15s, transform .15s;
+    position: relative; overflow: hidden;
+  }
+  .trip-card:hover { box-shadow: 0 6px 18px rgba(0,0,0,0.08); transform: translateY(-1px); }
+  .trip-card .strip { position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--accent), var(--accent-dark)); }
+  .trip-card h3 { margin: 8px 0 4px; font-size: 17px; }
+  .trip-card .dest { color: var(--ink-soft); font-size: 13px; margin-bottom: 8px; }
+  .trip-card .dates { font-size: 12px; color: var(--ink-soft); }
+  .trip-card .count { font-size: 12px; color: var(--accent-dark); margin-top: 8px; font-weight: 600; }
+
+  .empty-state { text-align: center; padding: 60px 20px; color: var(--ink-soft); }
+  .empty-state .big { font-size: 42px; margin-bottom: 12px; }
+
+  /* Trip detail */
+  .trip-header {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;
+  }
+  .trip-header .info h2 { margin: 0 0 4px; font-size: 20px; }
+  .trip-header .info .meta { color: var(--ink-soft); font-size: 13px; }
+  .trip-header .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+  /* Day timeline */
+  .day-block { margin-bottom: 22px; }
+  .day-title {
+    display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px;
+    padding-bottom: 6px; border-bottom: 2px dashed var(--line);
+  }
+  .day-title .num {
+    background: var(--ink); color: white; font-size: 12px; font-weight: 700;
+    padding: 3px 10px; border-radius: 20px;
+  }
+  .day-title .date { font-size: 15px; font-weight: 700; }
+  .day-title .noitems { font-size: 12px; color: var(--ink-soft); font-weight: 400; }
+
+  .timeline { position: relative; padding-left: 26px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px;
+    background: var(--line);
+  }
+  .item {
+    position: relative; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 12px 14px; margin-bottom: 10px;
+  }
+  .item::before {
+    content: ""; position: absolute; left: -22px; top: 16px; width: 12px; height: 12px;
+    border-radius: 50%; border: 3px solid var(--card); box-shadow: 0 0 0 2px var(--line);
+    background: var(--cat-color, var(--other));
+  }
+  .item .row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .item .titleline { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .item .tag {
+    font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+    padding: 2px 8px; border-radius: 20px; color: white; background: var(--cat-color, var(--other));
+  }
+  .item .title { font-weight: 700; font-size: 15px; }
+  .item .time { font-size: 13px; color: var(--ink-soft); white-space: nowrap; font-weight: 600; }
+  .item .details { margin-top: 6px; font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
+  .item .details b { color: var(--ink); }
+  .item .itemactions { margin-top: 8px; display: flex; gap: 6px; }
+  .item .attach { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--accent-dark); margin-top: 6px; cursor: pointer; }
+
+  /* Modal */
+  .overlay {
+    display: none; position: fixed; inset: 0; background: rgba(20,16,12,0.45);
+    align-items: flex-start; justify-content: center; padding: 30px 16px; overflow-y: auto; z-index: 50;
+  }
+  .overlay.show { display: flex; }
+  .modal {
+    background: var(--paper); border-radius: 16px; padding: 22px; width: 100%; max-width: 520px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  }
+  .modal h3 { margin: 0 0 16px; font-size: 18px; }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 12px; font-weight: 700; color: var(--ink-soft); margin-bottom: 5px; text-transform: uppercase; letter-spacing: .03em; }
+  .field input, .field select, .field textarea {
+    width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px;
+    font-size: 14px; font-family: inherit; background: white; color: var(--ink);
+  }
+  .field textarea { resize: vertical; min-height: 60px; }
+  .field-row { display: flex; gap: 10px; }
+  .field-row .field { flex: 1; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+  .cat-picker { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  .cat-opt {
+    padding: 7px 12px; border-radius: 20px; border: 1.5px solid var(--line); font-size: 13px;
+    font-weight: 600; cursor: pointer; background: white; color: var(--ink-soft);
+  }
+  .cat-opt.active { color: white; border-color: transparent; }
+
+  .paste-box {
+    background: #FFF7ED; border: 1px dashed #F0C089; border-radius: 10px; padding: 10px 12px; margin-bottom: 14px;
+  }
+  .paste-box textarea { width: 100%; border: 1px solid #F0C089; border-radius: 8px; padding: 8px; font-size: 13px; min-height: 54px; font-family: inherit; }
+  .paste-box .hint { font-size: 11px; color: #9A6B2E; margin-top: 6px; }
+  .paste-box .parse-btn { margin-top: 8px; }
+
+  .extract-banner {
+    border-radius: 10px; padding: 9px 12px; margin-bottom: 14px; font-size: 12.5px; line-height: 1.5;
+    border: 1px solid transparent;
+  }
+  .extract-banner.good { background: #EAF7EE; border-color: #B9E4C4; color: #1E6B3A; }
+  .extract-banner.partial { background: #FFF7ED; border-color: #F0C089; color: #9A6B2E; }
+  .extract-banner.poor { background: #FDECEA; border-color: #F3B9B0; color: #A32E1F; }
+
+  .field input.auto-filled, .field textarea.auto-filled {
+    background: #FFF7ED; border-color: #F0C089;
+  }
+
+  .toolbar { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+  .hidden-file { display: none; }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--ink); color: white; padding: 10px 18px; border-radius: 30px; font-size: 13px;
+    opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(-6px); }
+
+  .claude-tip {
+    background: #EEF6FF; border: 1px solid #C9E1FA; border-radius: 12px; padding: 12px 14px;
+    font-size: 13px; color: #1F4E79; margin-bottom: 16px; line-height: 1.5;
+  }
+  .claude-tip b { color: #12365A; }
+
+  @media (max-width: 480px) {
+    .brand h1 { font-size: 18px; }
+    .field-row { flex-direction: column; gap: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div id="signInGate" style="display:flex;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center;padding:24px;">
+  <div class="logo" style="width:60px;height:60px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:flex;align-items:center;justify-content:center;font-size:30px;">🧭</div>
+  <h1 style="margin:0;">Raasta</h1>
+  <p style="color:var(--ink-soft);max-width:320px;margin:0;font-size:14px;line-height:1.5;">Sign in to see your trips, and any trips your family or assistant have shared with you.</p>
+  <div id="googleBtn"></div>
+  <p id="signInError" style="color:var(--danger);font-size:12px;display:none;"></p>
+</div>
+
+<div class="app" id="appRoot" style="display:none;">
+  <header class="top">
+    <div class="brand">
+      <div class="logo">🧭</div>
+      <div>
+        <h1>Raasta</h1>
+        <div class="tagline">your trip, one clear path</div>
+      </div>
+    </div>
+    <div id="headerActions"></div>
+  </header>
+
+  <div id="view"></div>
+</div>
+
+<!-- Trip create/edit modal -->
+<div class="overlay" id="tripOverlay">
+  <div class="modal">
+    <h3 id="tripModalTitle">New Trip</h3>
+    <div class="field">
+      <label>Trip name</label>
+      <input type="text" id="tripName" placeholder="e.g. Tokyo Offsite">
+    </div>
+    <div class="field">
+      <label>Destination</label>
+      <input type="text" id="tripDest" placeholder="e.g. Tokyo, Japan">
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label>Start date</label>
+        <input type="date" id="tripStart">
+      </div>
+      <div class="field">
+        <label>End date</label>
+        <input type="date" id="tripEnd">
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" onclick="closeTripModal()">Cancel</button>
+      <button class="btn-primary" onclick="saveTrip()">Save Trip</button>
+    </div>
+  </div>
+</div>
+
+<!-- Settings modal -->
+<div class="overlay" id="settingsOverlay">
+  <div class="modal" style="max-width:400px;">
+    <h3>Settings</h3>
+    <div id="settingsAccount" style="display:flex;align-items:center;gap:10px;margin-bottom:14px;padding:10px;background:var(--bg);border-radius:10px;"></div>
+    <p style="font-size:13px;color:var(--ink-soft);line-height:1.5;margin-top:-4px;">
+      Your trips are synced to your account, so they show up on every device you sign into. Only you and the people
+      you explicitly share a trip with can see it (find "Share" inside a trip). Export a local backup any time, or
+      Import an old backup to bring trips in as new trips of your own.
+    </p>
+    <div class="modal-actions" style="justify-content:flex-start;flex-wrap:wrap;">
+      <button class="btn-secondary" onclick="triggerImport()">Import backup</button>
+      <button class="btn-secondary" onclick="exportData()">Export backup</button>
+    </div>
+    <div class="modal-actions" style="justify-content:space-between;">
+      <button class="btn-danger" onclick="signOut()">Sign out</button>
+      <button class="btn-secondary" onclick="closeSettingsModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Trip sharing modal -->
+<div class="overlay" id="shareOverlay">
+  <div class="modal" style="max-width:440px;">
+    <h3>Share this trip</h3>
+    <p style="font-size:13px;color:var(--ink-soft);line-height:1.5;margin-top:-8px;">
+      Invite by email. Editors can add/change items; viewers can only look. They'll see this trip next time they
+      sign in with that Google account — no account needed to invite them.
+    </p>
+    <div class="field-row">
+      <div class="field" style="flex:2;">
+        <label>Email</label>
+        <input type="email" id="shareEmail" placeholder="name@example.com">
+      </div>
+      <div class="field">
+        <label>Access</label>
+        <select id="shareRole">
+          <option value="editor">Editor</option>
+          <option value="viewer">Viewer</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-secondary" onclick="inviteMember()">+ Invite</button>
+    <div id="membersList" style="margin-top:16px;"></div>
+    <div class="modal-actions">
+      <button class="btn-secondary" onclick="closeShareModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Item add/edit modal -->
+<div class="overlay" id="itemOverlay">
+  <div class="modal">
+    <h3 id="itemModalTitle">Add to Itinerary</h3>
+
+    <div class="paste-box">
+      <label style="font-size:12px;font-weight:700;color:#9A6B2E;text-transform:uppercase;">Smart paste (optional)</label>
+      <textarea id="pasteText" placeholder="Paste booking confirmation text here (flight, hotel, cab email, etc.) and Raasta will try to auto-fill the fields below."></textarea>
+      <button class="btn-secondary parse-btn" onclick="smartParse()">✨ Auto-fill from pasted text</button>
+      <div class="hint">Heuristic parser — always double-check the fields before saving. Attaching a PDF or photo below now auto-reads it too, no pasting needed.</div>
+    </div>
+
+    <div class="field">
+      <label>Attach ticket / voucher (PDF or photo) — Raasta reads it automatically</label>
+      <input type="file" id="itemFile" accept="image/*,.pdf">
+      <div id="fileNote" style="font-size:12px;color:var(--ink-soft);margin-top:4px;"></div>
+    </div>
+
+    <div id="extractBanner" style="display:none;"></div>
+
+    <div class="field">
+      <label>What is this?</label>
+      <div class="cat-picker" id="catPicker"></div>
+    </div>
+
+    <div id="itemDetailFields" style="display:none;">
+      <div class="field">
+        <label>Title</label>
+        <input type="text" id="itemTitle" placeholder="e.g. AI 202 Delhi → Mumbai">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>Date</label>
+          <input type="date" id="itemDate">
+        </div>
+        <div class="field">
+          <label id="itemStartLabel">Start time</label>
+          <input type="time" id="itemStart">
+        </div>
+        <div class="field">
+          <label id="itemEndLabel">End time (optional)</label>
+          <input type="time" id="itemEnd">
+        </div>
+      </div>
+      <div class="field">
+        <label id="itemLocationLabel">Location / Route</label>
+        <input type="text" id="itemLocation" placeholder="e.g. Delhi (DEL) → Mumbai (BOM)">
+      </div>
+      <div class="field-row" id="flightFieldsRow">
+        <div class="field">
+          <label>Departure Terminal</label>
+          <input type="text" id="itemTerminal" placeholder="e.g. T3">
+        </div>
+        <div class="field">
+          <label>Arrival Terminal</label>
+          <input type="text" id="itemTerminalArr" placeholder="e.g. T2">
+        </div>
+      </div>
+      <div class="field" id="seatFieldWrap">
+        <label>Seat</label>
+        <input type="text" id="itemSeat" placeholder="e.g. 14A">
+      </div>
+      <div class="field-row" id="cabFieldsRow">
+        <div class="field">
+          <label>Driver (name &amp; phone)</label>
+          <input type="text" id="itemDriver" placeholder="e.g. Manoj Kumar (9205746340)">
+        </div>
+        <div class="field">
+          <label>Vehicle No.</label>
+          <input type="text" id="itemVehicleNo" placeholder="e.g. HR58D1802">
+        </div>
+      </div>
+      <div class="field">
+        <label>Confirmation / Booking ref</label>
+        <input type="text" id="itemRef" placeholder="e.g. PNR ABC123">
+      </div>
+      <div class="field">
+        <label>Notes</label>
+        <textarea id="itemNotes" placeholder="Seat number, contact person, gate, anything else"></textarea>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn-secondary" onclick="closeItemModal()">Cancel</button>
+      <button class="btn-primary" onclick="saveItem()">Save</button>
+    </div>
+  </div>
+</div>
+
+<input type="file" id="importFile" accept="application/json" class="hidden-file">
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- Data layer ----------
+   Trips/items now live server-side (Netlify Database), not in localStorage — this is
+   what makes sharing with family/EA possible. The only thing kept locally is the
+   session token, so you don't have to sign in with Google every single visit. */
+const CATS = [
+  { id: "flight",  label: "Flight",   icon: "✈️", color: "var(--flight)" },
+  { id: "train",   label: "Train",    icon: "🚆", color: "#4C6EF5" },
+  { id: "hotel",   label: "Hotel",    icon: "🏨", color: "var(--hotel)" },
+  { id: "cab",     label: "Cab/Transport", icon: "🚗", color: "var(--cab)" },
+  { id: "meeting", label: "Meeting/Appt", icon: "📅", color: "var(--meeting)" },
+  { id: "other",   label: "Other",    icon: "📌", color: "var(--other)" },
+];
+
+// Public identifier from the Google Cloud OAuth client — not a secret, safe to leave in the file.
+const GOOGLE_CLIENT_ID = "445587484983-fhth6i6p1pn9lm19tadmvcp9hp2d97jr.apps.googleusercontent.com";
+
+const SESSION_KEY = "raasta_session_v1";
+let session = null;       // { token, user: {id, email, name, picture} }
+let gsiReady = false;
+
+function loadSession() {
+  try {
+    const raw = localStorage.getItem(SESSION_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (e) {}
+  return null;
+}
+function persistSession(s) { localStorage.setItem(SESSION_KEY, JSON.stringify(s)); }
+function clearSession() { localStorage.removeItem(SESSION_KEY); }
+
+// state.trips: lightweight list for the home screen (no items, cheap to fetch).
+// state.activeTrip: full detail (trip fields + items) for whichever trip is open —
+// fetched fresh each time a trip is opened so edits from other people show up.
+let state = { trips: [], activeTripId: null, activeTrip: null };
+let editingItemId = null;
+let editingTripId = null;
+let selectedCat = "flight";
+let pendingAttachment = null;
+
+// Thin fetch wrapper: attaches the session token, and signs the user out if the
+// server says the session is no longer valid (expired/revoked) rather than showing
+// a confusing error.
+async function api(path, opts) {
+  opts = opts || {};
+  const headers = Object.assign({ "content-type": "application/json" }, opts.headers || {});
+  if (session) headers["authorization"] = "Bearer " + session.token;
+  const res = await fetch(path, Object.assign({}, opts, { headers }));
+  if (res.status === 401) {
+    signOut();
+    throw new Error("Your session expired — please sign in again.");
+  }
+  if (!res.ok) {
+    const body = await res.json().catch(() => ({}));
+    throw new Error(body.error || ("Something went wrong (" + res.status + ")"));
+  }
+  if (res.status === 204) return null;
+  return res.json();
+}
+function catInfo(id) { return CATS.find(c => c.id === id) || CATS[CATS.length - 1]; }
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 1800);
+}
+
+/* ---------- Auth (Sign in with Google) ---------- */
+// Called by the GSI <script onload>, once Google's button-rendering library is ready.
+function onGsiReady() {
+  gsiReady = true;
+  if (!session) initGoogleButton();
+}
+function initGoogleButton() {
+  if (!gsiReady || !window.google) return;
+  google.accounts.id.initialize({ client_id: GOOGLE_CLIENT_ID, callback: handleGoogleCredential });
+  google.accounts.id.renderButton(document.getElementById("googleBtn"), { theme: "outline", size: "large", width: 280 });
+}
+
+async function handleGoogleCredential(response) {
+  const errEl = document.getElementById("signInError");
+  errEl.style.display = "none";
+  try {
+    const data = await fetch("/api/auth", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ credential: response.credential }),
+    }).then(r => {
+      if (!r.ok) throw new Error("Sign-in failed");
+      return r.json();
+    });
+    session = data;
+    persistSession(session);
+    await showApp();
+  } catch (e) {
+    errEl.textContent = "Sign-in didn't work — please try again.";
+    errEl.style.display = "block";
+  }
+}
+
+function signOut() {
+  session = null;
+  clearSession();
+  state = { trips: [], activeTripId: null, activeTrip: null };
+  showSignIn();
+}
+
+function showSignIn() {
+  document.getElementById("appRoot").style.display = "none";
+  document.getElementById("signInGate").style.display = "flex";
+  initGoogleButton();
+}
+
+async function showApp() {
+  document.getElementById("signInGate").style.display = "none";
+  document.getElementById("appRoot").style.display = "block";
+  const el = document.getElementById("settingsAccount");
+  if (el && session) {
+    el.innerHTML = `
+      ${session.user.picture ? `<img src="${esc(session.user.picture)}" style="width:36px;height:36px;border-radius:50%;">` : ""}
+      <div>
+        <div style="font-size:13px;font-weight:700;">${esc(session.user.name || session.user.email)}</div>
+        <div style="font-size:12px;color:var(--ink-soft);">${esc(session.user.email)}</div>
+      </div>`;
+  }
+  await refreshTrips();
+}
+
+/* ---------- Rendering ---------- */
+function render() {
+  const headerActions = document.getElementById("headerActions");
+  const view = document.getElementById("view");
+
+  if (!state.activeTripId || !state.activeTrip) {
+    headerActions.innerHTML = `
+      <button class="btn-ghost" onclick="openSettingsModal()" title="Settings" aria-label="Settings">⚙️</button>
+      <button class="btn-primary" onclick="openTripModal()">+ New Trip</button>
+    `;
+    renderHome(view);
+  } else {
+    headerActions.innerHTML = `
+      <button class="btn-ghost" onclick="goHome()">← All trips</button>
+      <button class="btn-ghost" onclick="openSettingsModal()" title="Settings" aria-label="Settings">⚙️</button>
+    `;
+    renderTrip(view, state.activeTrip);
+  }
+}
+
+function renderHome(view) {
+  if (state.trips.length === 0) {
+    view.innerHTML = `
+      <div class="empty-state">
+        <div class="big">🗺️</div>
+        <h3 style="color:var(--ink)">No trips yet</h3>
+        <p>Create a trip, then add flights, hotels, cabs and meetings — Raasta lines them all up by day.</p>
+        <button class="btn-primary" onclick="openTripModal()">+ Create your first trip</button>
+      </div>`;
+    return;
+  }
+  let html = `<div class="trip-grid">`;
+  state.trips
+    .slice()
+    .sort((a, b) => (a.startDate || "").localeCompare(b.startDate || ""))
+    .forEach(trip => {
+      const n = trip.itemCount || 0;
+      const roleBadge = trip.role !== "owner"
+        ? `<span style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--accent-dark);background:#FFF1E8;padding:2px 8px;border-radius:20px;">Shared · ${esc(trip.role)}</span>`
+        : "";
+      html += `
+        <div class="trip-card" onclick="openTrip('${trip.id}')">
+          <div class="strip"></div>
+          <h3>${esc(trip.name)}</h3>
+          <div class="dest">📍 ${esc(trip.destination || "—")}</div>
+          <div class="dates">${fmtDate(trip.startDate)} → ${fmtDate(trip.endDate)}</div>
+          <div class="count" style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+            <span>${n} item${n === 1 ? "" : "s"}</span>${roleBadge}
+          </div>
+        </div>`;
+    });
+  html += `</div>`;
+  view.innerHTML = html;
+}
+
+function renderTrip(view, trip) {
+  const days = getTripDays(trip);
+  const itemsByDay = {};
+  days.forEach(d => itemsByDay[d] = []);
+  trip.items.forEach(it => {
+    const d = it.date || days[0];
+    if (!itemsByDay[d]) itemsByDay[d] = [];
+    itemsByDay[d].push(it);
+  });
+  Object.keys(itemsByDay).forEach(d => {
+    itemsByDay[d].sort((a, b) => (a.startTime || "99:99").localeCompare(b.startTime || "99:99"));
+  });
+
+  const canEdit = trip.role === "owner" || trip.role === "editor";
+  const isOwner = trip.role === "owner";
+
+  let html = `
+    <div class="trip-header">
+      <div class="info">
+        <h2>${esc(trip.name)}</h2>
+        <div class="meta">📍 ${esc(trip.destination || "—")} · ${fmtDate(trip.startDate)} → ${fmtDate(trip.endDate)}
+          ${trip.role !== "owner" ? " · shared with you (" + esc(trip.role) + ")" : ""}
+        </div>
+      </div>
+      <div class="actions">
+        ${isOwner ? `<button class="btn-secondary" onclick="openShareModal()">👥 Share</button>` : ""}
+        ${canEdit ? `<button class="btn-secondary" onclick="openTripModal('${trip.id}')">Edit trip</button>` : ""}
+        ${isOwner ? `<button class="btn-danger" onclick="deleteTrip('${trip.id}')">Delete trip</button>` : ""}
+        ${canEdit ? `<button class="btn-primary" onclick="openItemModal(null)">+ Add item</button>` : ""}
+      </div>
+    </div>
+    <div class="claude-tip">
+      💡 <b>Tip:</b> When adding an item, attach the ticket's PDF or a photo of it — Raasta reads the text right in your browser (nothing is uploaded anywhere) and fills in the fields for you. Always give the auto-filled fields a quick check before saving.
+    </div>
+  `;
+
+  const allDays = Object.keys(itemsByDay).sort();
+  if (allDays.length === 0) {
+    html += `<div class="empty-state"><div class="big">🧳</div><p>No days in range — check the trip dates.</p></div>`;
+  }
+  allDays.forEach((d, idx) => {
+    const items = itemsByDay[d];
+    html += `<div class="day-block">
+      <div class="day-title">
+        <span class="num">DAY ${idx + 1}</span>
+        <span class="date">${fmtDateLong(d)}</span>
+        ${items.length === 0 ? '<span class="noitems">— nothing planned yet</span>' : ''}
+      </div>`;
+    if (items.length > 0) {
+      html += `<div class="timeline">`;
+      items.forEach(it => { html += renderItem(it, canEdit); });
+      html += `</div>`;
+    }
+    html += `</div>`;
+  });
+
+  view.innerHTML = html;
+}
+
+function renderItem(it, canEdit) {
+  const cat = catInfo(it.category);
+  const isFlightLike = it.category === "flight" || it.category === "train";
+  let timeStr;
+  if (isFlightLike && (it.startTime || it.endTime)) {
+    timeStr = (it.startTime ? "🛫 " + it.startTime : "") + (it.endTime ? "  🛬 " + it.endTime : "");
+  } else {
+    timeStr = it.startTime ? (it.startTime + (it.endTime ? " – " + it.endTime : "")) : "All day";
+  }
+
+  let details = "";
+  if (isFlightLike) {
+    if (it.location) details += `<div>📍 <b>${esc(it.location)}</b></div>`;
+    if (it.terminal || it.terminalArrival) {
+      const bits = [];
+      if (it.terminal) bits.push("Departs: Terminal " + esc(it.terminal));
+      if (it.terminalArrival) bits.push("Arrives: Terminal " + esc(it.terminalArrival));
+      details += `<div>🏷️ ${bits.join(" · ")}</div>`;
+    }
+    if (it.seat) details += `<div>💺 Seat ${esc(it.seat)}</div>`;
+    if (it.ref) details += `<div>🔖 ${esc(it.ref)}</div>`;
+    if (it.notes) details += `<div>📝 ${esc(it.notes)}</div>`;
+  } else if (it.category === "cab") {
+    if (it.location) details += `<div>📍 <b>${esc(it.location)}</b></div>`;
+    if (it.driverInfo) details += `<div>🧑‍✈️ ${esc(it.driverInfo)}</div>`;
+    if (it.vehicleNo) details += `<div>🚘 ${esc(it.vehicleNo)}</div>`;
+    if (it.ref) details += `<div>🔖 ${esc(it.ref)}</div>`;
+    if (it.notes) details += `<div>📝 ${esc(it.notes)}</div>`;
+  } else {
+    if (it.location) details += `<div>📍 <b>${esc(it.location)}</b></div>`;
+    if (it.ref) details += `<div>🔖 ${esc(it.ref)}</div>`;
+    if (it.notes) details += `<div>📝 ${esc(it.notes)}</div>`;
+  }
+  const attach = it.attachmentName
+    ? `<div class="attach" onclick="viewAttachment('${it.id}')">📎 ${esc(it.attachmentName)}</div>`
+    : "";
+  return `
+    <div class="item" style="--cat-color:${cat.color}">
+      <div class="row1">
+        <div class="titleline">
+          <span class="tag">${cat.icon} ${cat.label}</span>
+          <span class="title">${esc(it.title || "Untitled")}</span>
+        </div>
+        <span class="time">${timeStr}</span>
+      </div>
+      <div class="details">${details}</div>
+      ${attach}
+      ${canEdit ? `
+      <div class="itemactions">
+        <button class="btn-ghost" onclick="openItemModal('${it.id}')">Edit</button>
+        <button class="btn-danger" onclick="deleteItem('${it.id}')">Delete</button>
+      </div>` : ""}
+    </div>`;
+}
+
+/* ---------- Helpers ---------- */
+function esc(s) {
+  if (s === undefined || s === null) return "";
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function fmtDate(d) {
+  if (!d) return "—";
+  const dt = new Date(d + "T00:00:00");
+  return dt.toLocaleDateString(undefined, { day: "2-digit", month: "short", year: "numeric" });
+}
+function fmtDateLong(d) {
+  const dt = new Date(d + "T00:00:00");
+  return dt.toLocaleDateString(undefined, { weekday: "long", day: "2-digit", month: "short", year: "numeric" });
+}
+// Builds a YYYY-MM-DD string from a Date's LOCAL components — never use
+// toISOString() here, it converts to UTC first and silently shifts the date
+// by a day in any timezone ahead of UTC (e.g. IST).
+function localDateStr(dt) {
+  return dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
+}
+function getTripDays(trip) {
+  const days = [];
+  if (!trip.startDate || !trip.endDate) return days;
+  let cur = new Date(trip.startDate + "T00:00:00");
+  const end = new Date(trip.endDate + "T00:00:00");
+  while (cur <= end) {
+    days.push(localDateStr(cur));
+    cur.setDate(cur.getDate() + 1);
+  }
+  return days;
+}
+
+/* ---------- Trip CRUD ---------- */
+function openTripModal(tripId) {
+  editingTripId = tripId || null;
+  document.getElementById("tripModalTitle").textContent = tripId ? "Edit Trip" : "New Trip";
+  if (tripId) {
+    // Editing only ever happens on the currently-open trip (the button lives in the
+    // trip header), so state.activeTrip already has the full, current values.
+    const t = state.activeTrip;
+    document.getElementById("tripName").value = t.name || "";
+    document.getElementById("tripDest").value = t.destination || "";
+    document.getElementById("tripStart").value = t.startDate || "";
+    document.getElementById("tripEnd").value = t.endDate || "";
+  } else {
+    document.getElementById("tripName").value = "";
+    document.getElementById("tripDest").value = "";
+    document.getElementById("tripStart").value = "";
+    document.getElementById("tripEnd").value = "";
+  }
+  document.getElementById("tripOverlay").classList.add("show");
+}
+function closeTripModal() { document.getElementById("tripOverlay").classList.remove("show"); }
+
+async function saveTrip() {
+  const name = document.getElementById("tripName").value.trim();
+  const destination = document.getElementById("tripDest").value.trim();
+  const startDate = document.getElementById("tripStart").value;
+  const endDate = document.getElementById("tripEnd").value;
+  if (!name || !startDate || !endDate) { toast("Please fill name and dates"); return; }
+  try {
+    if (editingTripId) {
+      const updated = await api("/api/trips/" + editingTripId, {
+        method: "PUT",
+        body: JSON.stringify({ name, destination, startDate, endDate }),
+      });
+      if (state.activeTrip && state.activeTrip.id === editingTripId) {
+        Object.assign(state.activeTrip, updated);
+      }
+    } else {
+      const created = await api("/api/trips", {
+        method: "POST",
+        body: JSON.stringify({ name, destination, startDate, endDate }),
+      });
+      state.activeTripId = created.id;
+      state.activeTrip = Object.assign({}, created, { items: [] });
+    }
+    await refreshTrips();
+    closeTripModal();
+    render();
+    toast("Trip saved");
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function deleteTrip(id) {
+  if (!confirm("Delete this trip and all its items?")) return;
+  try {
+    await api("/api/trips/" + id, { method: "DELETE" });
+    if (state.activeTripId === id) { state.activeTripId = null; state.activeTrip = null; }
+    await refreshTrips();
+    render();
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function refreshTrips() {
+  try {
+    state.trips = await api("/api/trips");
+  } catch (e) {
+    toast(e.message);
+  }
+  render();
+}
+
+async function openTrip(id) {
+  try {
+    const data = await api("/api/trips/" + id);
+    state.activeTrip = Object.assign({ id }, data.trip, { items: data.items });
+    state.activeTripId = id;
+  } catch (e) {
+    toast(e.message);
+    return;
+  }
+  render();
+}
+function goHome() { state.activeTripId = null; state.activeTrip = null; render(); }
+
+/* ---------- Item CRUD ---------- */
+function renderCatPicker() {
+  const el = document.getElementById("catPicker");
+  el.innerHTML = CATS.map(c => `
+    <div class="cat-opt ${c.id === selectedCat ? 'active' : ''}"
+         style="${c.id === selectedCat ? 'background:' + c.color + ';border-color:' + c.color + ';' : ''}"
+         onclick="selectCat('${c.id}')">${c.icon} ${c.label}</div>
+  `).join("");
+}
+function selectCat(id) {
+  selectedCat = id;
+  renderCatPicker();
+  updateItemFormForCategory();
+  document.getElementById("itemDetailFields").style.display = "block";
+}
+
+// Adjusts field labels/placeholders and shows the Terminal/Seat row only when relevant,
+// so a flight shows "Departure/Arrival time" + Terminal + Seat, while a hotel shows
+// "Check-in/Check-out" and an address, etc.
+const CATEGORY_FIELD_COPY = {
+  flight:  { loc: ["From → To", "e.g. Delhi (DEL) → Mumbai (BOM)"], start: "Departure time", end: "Arrival time", showFlightFields: true, showCabFields: false },
+  train:   { loc: ["From → To", "e.g. New Delhi (NDLS) → Mumbai CST (CSTM)"], start: "Departure time", end: "Arrival time", showFlightFields: true, showCabFields: false },
+  hotel:   { loc: ["Address", "e.g. MG Road, Bengaluru"], start: "Check-in time", end: "Check-out time", showFlightFields: false, showCabFields: false },
+  cab:     { loc: ["Pickup → Drop", "e.g. Home → Airport"], start: "Pickup time", end: "Drop-off time (optional)", showFlightFields: false, showCabFields: true },
+  meeting: { loc: ["Location", "e.g. Conference Room B"], start: "Start time", end: "End time (optional)", showFlightFields: false, showCabFields: false },
+  other:   { loc: ["Location", "e.g."], start: "Start time", end: "End time (optional)", showFlightFields: false, showCabFields: false },
+};
+function updateItemFormForCategory() {
+  const copy = CATEGORY_FIELD_COPY[selectedCat] || CATEGORY_FIELD_COPY.other;
+  document.getElementById("itemLocationLabel").textContent = copy.loc[0];
+  document.getElementById("itemLocation").placeholder = copy.loc[1];
+  document.getElementById("itemStartLabel").textContent = copy.start;
+  document.getElementById("itemEndLabel").textContent = copy.end;
+  document.getElementById("flightFieldsRow").style.display = copy.showFlightFields ? "flex" : "none";
+  document.getElementById("seatFieldWrap").style.display = copy.showFlightFields ? "block" : "none";
+  document.getElementById("cabFieldsRow").style.display = copy.showCabFields ? "flex" : "none";
+}
+
+function openItemModal(itemId) {
+  editingItemId = itemId || null;
+  pendingAttachment = null;
+  document.getElementById("itemModalTitle").textContent = itemId ? "Edit Item" : "Add to Itinerary";
+  document.getElementById("pasteText").value = "";
+  document.getElementById("fileNote").textContent = "";
+  document.getElementById("itemFile").value = "";
+  clearExtractBanner();
+  const trip = state.activeTrip;
+
+  if (itemId) {
+    const it = trip.items.find(x => x.id === itemId);
+    selectedCat = it.category;
+    document.getElementById("itemTitle").value = it.title || "";
+    document.getElementById("itemDate").value = it.date || trip.startDate;
+    document.getElementById("itemStart").value = it.startTime || "";
+    document.getElementById("itemEnd").value = it.endTime || "";
+    document.getElementById("itemLocation").value = it.location || "";
+    document.getElementById("itemTerminal").value = it.terminal || "";
+    document.getElementById("itemTerminalArr").value = it.terminalArrival || "";
+    document.getElementById("itemSeat").value = it.seat || "";
+    document.getElementById("itemDriver").value = it.driverInfo || "";
+    document.getElementById("itemVehicleNo").value = it.vehicleNo || "";
+    document.getElementById("itemRef").value = it.ref || "";
+    document.getElementById("itemNotes").value = it.notes || "";
+    if (it.attachmentName) document.getElementById("fileNote").textContent = "Current: " + it.attachmentName;
+    pendingAttachment = it.attachmentData ? { name: it.attachmentName, data: it.attachmentData } : null;
+  } else {
+    // No category chosen yet — the detail fields stay hidden until the user picks one,
+    // or a category gets auto-detected from smart-paste / an attached file.
+    selectedCat = null;
+    document.getElementById("itemTitle").value = "";
+    document.getElementById("itemDate").value = trip.startDate;
+    document.getElementById("itemStart").value = "";
+    document.getElementById("itemEnd").value = "";
+    document.getElementById("itemLocation").value = "";
+    document.getElementById("itemTerminal").value = "";
+    document.getElementById("itemTerminalArr").value = "";
+    document.getElementById("itemSeat").value = "";
+    document.getElementById("itemDriver").value = "";
+    document.getElementById("itemVehicleNo").value = "";
+    document.getElementById("itemRef").value = "";
+    document.getElementById("itemNotes").value = "";
+  }
+  renderCatPicker();
+  updateItemFormForCategory();
+  document.getElementById("itemDetailFields").style.display = selectedCat ? "block" : "none";
+  document.getElementById("itemOverlay").classList.add("show");
+}
+function closeItemModal() { document.getElementById("itemOverlay").classList.remove("show"); }
+
+/* ---------- Lazy-loaded libraries for reading tickets ---------- */
+const PDFJS_URL = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+const PDFJS_WORKER_URL = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+const TESSERACT_URL = "https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.0.4/tesseract.min.js";
+
+const _loadedScripts = {};
+function loadScriptOnce(url) {
+  if (_loadedScripts[url]) return _loadedScripts[url];
+  _loadedScripts[url] = new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = url;
+    s.onload = () => resolve();
+    s.onerror = () => reject(new Error("Failed to load " + url));
+    document.head.appendChild(s);
+  });
+  return _loadedScripts[url];
+}
+
+// pdf.js hands back a flat list of text fragments with position data, NOT lines —
+// naively joining them with spaces collapses a whole page into one run-on string
+// and destroys any label/value layout (e.g. a boarding pass's "SEAT: ZONE:" row
+// sitting right above its "11G 1" values row becomes indistinguishable from
+// plain body text). Group fragments into visual lines by Y-coordinate first,
+// order each line left-to-right by X-coordinate, THEN join — this is what lets
+// the rest of the parser (extractLabelGrid especially) actually work.
+function reconstructLines(items) {
+  const rows = [];
+  const TOL = 2; // vertical tolerance (PDF units) for "same line"
+  for (const it of items) {
+    if (!it.str || !it.str.trim()) continue;
+    const y = it.transform[5];
+    let row = rows.find(r => Math.abs(r.y - y) <= TOL);
+    if (!row) { row = { y, items: [] }; rows.push(row); }
+    row.items.push(it);
+  }
+  rows.sort((a, b) => b.y - a.y); // PDF y-axis runs bottom-to-top; flip for reading order
+  return rows.map(row => {
+    row.items.sort((a, b) => a.transform[4] - b.transform[4]); // left-to-right by x
+    return row.items.map(it => it.str).join(" ");
+  }).join("\n");
+}
+
+async function extractTextFromPDF(arrayBuffer) {
+  await loadScriptOnce(PDFJS_URL);
+  if (!window.pdfjsLib.GlobalWorkerOptions.workerSrc) {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER_URL;
+  }
+  const pdf = await window.pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+  let text = "";
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const page = await pdf.getPage(i);
+    const content = await page.getTextContent();
+    text += reconstructLines(content.items) + "\n\n";
+  }
+  return text;
+}
+
+async function extractTextFromImage(fileOrDataUrl) {
+  await loadScriptOnce(TESSERACT_URL);
+  const worker = await window.Tesseract.createWorker("eng");
+  // PSM 4 ("assume a single column of text of variable sizes") reads dense,
+  // multi-column layouts like boarding passes far more reliably than the
+  // default automatic page segmentation — tested against a real boarding
+  // pass photo where the default mode silently dropped the terminal numbers
+  // entirely, while PSM 4 recovered them correctly.
+  await worker.setParameters({ tessedit_pageseg_mode: "4" });
+  const { data } = await worker.recognize(fileOrDataUrl);
+  await worker.terminate();
+  return data.text;
+}
+
+document.getElementById("itemFile").addEventListener("change", async function(e) {
+  const f = e.target.files[0];
+  if (!f) return;
+  const fileNote = document.getElementById("fileNote");
+
+  // Store the attachment for later viewing (small files only, embedded as base64)
+  if (f.size > 3 * 1024 * 1024) {
+    pendingAttachment = { name: f.name, data: null };
+    fileNote.textContent = f.name + " (too large to embed — name saved only)";
+  } else {
+    pendingAttachment = { name: f.name, data: await new Promise(resolve => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.readAsDataURL(f);
+    }) };
+    fileNote.textContent = "Attached: " + f.name;
+  }
+
+  // Try to auto-read the ticket's text (PDF via pdf.js, photo via OCR)
+  const isPDF = f.type === "application/pdf" || /\.pdf$/i.test(f.name);
+  const isImage = f.type.startsWith("image/");
+  if (!isPDF && !isImage) return;
+
+  fileNote.textContent = "Reading " + f.name + " … (first time may take a few seconds to load the reader)";
+  try {
+    let text = "";
+    if (isPDF) {
+      text = await extractTextFromPDF(await f.arrayBuffer());
+    } else {
+      text = await extractTextFromImage(pendingAttachment.data || f);
+    }
+    if (text && text.trim().length > 5) {
+      const guess = parseTicketText(text);
+      applyGuessToForm(guess);
+      showExtractBanner(assessExtraction(guess));
+      document.getElementById("pasteText").value = text.trim().slice(0, 1500);
+      fileNote.textContent = "Attached: " + f.name + " — auto-filled below, please review before saving";
+      toast("Read the file and auto-filled the fields");
+    } else {
+      fileNote.textContent = "Attached: " + f.name + " (couldn't find readable text — please fill fields manually)";
+      showExtractBanner({ level: "poor", message: "Couldn't find any readable text in this file — please fill in the fields manually." });
+    }
+  } catch (err) {
+    fileNote.textContent = "Attached: " + f.name + " (auto-read failed — please fill fields manually)";
+    showExtractBanner({ level: "poor", message: "Auto-read failed for this file — please fill in the fields manually." });
+  }
+});
+
+async function saveItem() {
+  if (!selectedCat) { toast("Please choose what kind of item this is"); return; }
+  const title = document.getElementById("itemTitle").value.trim();
+  const date = document.getElementById("itemDate").value;
+  if (!title || !date) { toast("Please add a title and date"); return; }
+
+  const payload = {
+    category: selectedCat,
+    title,
+    date,
+    startTime: document.getElementById("itemStart").value,
+    endTime: document.getElementById("itemEnd").value,
+    location: document.getElementById("itemLocation").value.trim(),
+    terminal: document.getElementById("itemTerminal").value.trim(),
+    terminalArrival: document.getElementById("itemTerminalArr").value.trim(),
+    seat: document.getElementById("itemSeat").value.trim(),
+    driverInfo: document.getElementById("itemDriver").value.trim(),
+    vehicleNo: document.getElementById("itemVehicleNo").value.trim(),
+    ref: document.getElementById("itemRef").value.trim(),
+    notes: document.getElementById("itemNotes").value.trim(),
+  };
+  if (pendingAttachment) {
+    payload.attachmentName = pendingAttachment.name;
+    payload.attachmentData = pendingAttachment.data;
+  }
+
+  try {
+    if (editingItemId) {
+      const updated = await api(`/api/trips/${state.activeTripId}/items/${editingItemId}`, {
+        method: "PUT",
+        body: JSON.stringify(payload),
+      });
+      const idx = state.activeTrip.items.findIndex(x => x.id === editingItemId);
+      if (idx !== -1) state.activeTrip.items[idx] = updated;
+    } else {
+      const created = await api(`/api/trips/${state.activeTripId}/items`, {
+        method: "POST",
+        body: JSON.stringify(payload),
+      });
+      state.activeTrip.items.push(created);
+    }
+    closeItemModal();
+    render();
+    toast("Item saved");
+  } catch (e) {
+    toast(e.message);
+  }
+}
+async function deleteItem(id) {
+  try {
+    await api(`/api/trips/${state.activeTripId}/items/${id}`, { method: "DELETE" });
+    state.activeTrip.items = state.activeTrip.items.filter(x => x.id !== id);
+    render();
+  } catch (e) {
+    toast(e.message);
+  }
+}
+function viewAttachment(id) {
+  const trip = state.activeTrip;
+  const it = trip.items.find(x => x.id === id);
+  if (it.attachmentData) {
+    const w = window.open();
+    w.document.write(`<title>${esc(it.attachmentName)}</title><body style="margin:0;background:#222;display:flex;align-items:center;justify-content:center;min-height:100vh;">
+      ${it.attachmentData.startsWith('data:application/pdf') ? `<embed src="${it.attachmentData}" width="100%" height="100%" style="min-height:100vh;">` : `<img src="${it.attachmentData}" style="max-width:100%;max-height:100vh;">`}
+    </body>`);
+  } else {
+    toast("File was too large to store — no preview available");
+  }
+}
+
+/* ---------- Smart paste (heuristic parser) ---------- */
+function smartParse() {
+  const text = document.getElementById("pasteText").value;
+  if (!text.trim()) { toast("Paste some text first"); return; }
+  const guess = parseTicketText(text);
+  applyGuessToForm(guess);
+  showExtractBanner(assessExtraction(guess));
+  toast("Auto-filled — please review the fields");
+}
+
+// Fields that applyGuessToForm can populate, mapped to their input element IDs — used
+// both to set values and to mark them visually as "auto-filled, please double-check".
+const GUESS_FIELD_IDS = {
+  title: "itemTitle", date: "itemDate", startTime: "itemStart", endTime: "itemEnd",
+  location: "itemLocation", terminal: "itemTerminal", terminalArrival: "itemTerminalArr",
+  seat: "itemSeat", driverInfo: "itemDriver", vehicleNo: "itemVehicleNo", ref: "itemRef", notes: "itemNotes",
+};
+
+function applyGuessToForm(guess) {
+  if (guess.category) {
+    selectedCat = guess.category;
+    renderCatPicker();
+    updateItemFormForCategory();
+    document.getElementById("itemDetailFields").style.display = "block";
+  }
+  for (const key in GUESS_FIELD_IDS) {
+    if (!guess[key]) continue;
+    const el = document.getElementById(GUESS_FIELD_IDS[key]);
+    el.value = guess[key];
+    el.classList.add("auto-filled");
+  }
+}
+
+// Removes the "please double-check" highlight once the user has actually looked at /
+// edited a field — wired once at load time rather than re-bound on every auto-fill.
+function initAutoFillClearing() {
+  Object.values(GUESS_FIELD_IDS).forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("input", () => el.classList.remove("auto-filled"));
+  });
+}
+
+// Shows/hides the confidence banner at the top of the item modal based on how much of
+// the document we could actually read. See assessExtraction() for the scoring.
+function showExtractBanner(assessment) {
+  const el = document.getElementById("extractBanner");
+  if (!assessment) { el.style.display = "none"; return; }
+  el.className = "extract-banner " + assessment.level;
+  el.textContent = assessment.message;
+  el.style.display = "block";
+}
+function clearExtractBanner() {
+  showExtractBanner(null);
+  Object.values(GUESS_FIELD_IDS).forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.classList.remove("auto-filled");
+  });
+}
+
+// Parses common ticket/booking date formats straight into "YYYY-MM-DD" strings,
+// without ever going through Date/toISOString (which shifts the date by a day
+// depending on the browser's local timezone).
+// Rejects a guessed date if its year is implausible for a travel itinerary (far in the
+// past or unreasonably far in the future). This catches OCR/regex misreads that
+// produce a syntactically valid but nonsensical date (e.g. a 2-digit-swap turning
+// 2026 into 2062) — better to leave the field blank than silently populate a wrong date.
+function isPlausibleDate(dateStr) {
+  if (!dateStr) return false;
+  const year = parseInt(dateStr.slice(0, 4), 10);
+  const nowYear = new Date().getFullYear();
+  return year >= nowYear - 1 && year <= nowYear + 3;
+}
+
+function parseDateGuess(text) {
+  const months = { jan:1, feb:2, mar:3, apr:4, may:5, jun:6, jul:7, aug:8, sep:9, oct:10, nov:11, dec:12 };
+  const pad = n => String(n).padStart(2, "0");
+  let m, candidate = "";
+
+  // 2026-07-08 (ISO)
+  m = text.match(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b/);
+  if (m) candidate = `${m[1]}-${pad(m[2])}-${pad(m[3])}`;
+
+  // 12 Jul 2026 / 12th July, 2026
+  if (!candidate) {
+    m = text.match(/\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(\d{4})\b/);
+    if (m && months[m[2].slice(0, 3).toLowerCase()]) {
+      candidate = `${m[3]}-${pad(months[m[2].slice(0, 3).toLowerCase()])}-${pad(m[1])}`;
+    }
+  }
+
+  // Jul 12, 2026 / July 12 2026
+  if (!candidate) {
+    m = text.match(/\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/);
+    if (m && months[m[1].slice(0, 3).toLowerCase()]) {
+      candidate = `${m[3]}-${pad(months[m[1].slice(0, 3).toLowerCase()])}-${pad(m[2])}`;
+    }
+  }
+
+  // 08/07/2026 or 8-7-2026 — assumed DD/MM/YYYY (swapped to MM/DD if the "month" part is >12)
+  if (!candidate) {
+    m = text.match(/\b(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})\b/);
+    if (m) {
+      let d = parseInt(m[1], 10), mo = parseInt(m[2], 10);
+      const y = m[3];
+      if (mo > 12 && d <= 12) { const t = d; d = mo; mo = t; }
+      if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) candidate = `${y}-${pad(mo)}-${pad(d)}`;
+    }
+  }
+
+  return isPlausibleDate(candidate) ? candidate : "";
+}
+
+// Common IATA airport codes — used to prefer a real code over an incidental
+// 3-letter word when guessing the route from ticket text.
+const KNOWN_AIRPORT_CODES = new Set([
+  "DEL","BOM","BLR","MAA","CCU","HYD","PNQ","AMD","GOI","COK","JAI","LKO","PAT","GAU","IXC","IXB","IXR","IXJ",
+  "IXL","IDR","NAG","BBI","VNS","ATQ","SXR","IXA","STV","RPR","TRV","CJB","VGA","VTZ","IXM","IXE","UDR","JDH",
+  "LHR","LGW","JFK","EWR","LAX","ORD","DXB","SIN","HKG","CDG","FRA","AMS","SYD","MEL","YYZ","YVR","BKK","KUL",
+  "DOH","AUH","IST","ICN","NRT","HND","SFO","SEA","BOS","MIA","AKL","MNL","CMB","KTM","DAC",
+]);
+// Finds two known airport codes in the text, preferring a pair that sits next
+// to a separator like "-", "to", "/", or "→".
+function findKnownRoute(text) {
+  const upper = text.toUpperCase();
+  const codeAlt = [...KNOWN_AIRPORT_CODES].join("|");
+  const pair = upper.match(new RegExp(`\\b(${codeAlt})\\b\\s?(?:-|TO|\\u2192|\\/)\\s?\\b(${codeAlt})\\b`));
+  if (pair) return [pair[1], pair[2]];
+  // Fallback: pair the two known-code occurrences that are closest together in the
+  // text, rather than just the first two found anywhere in the document. Boarding
+  // passes often contain unrelated 3-letter matches further down (ads, footers,
+  // fare-rule blocks) — e.g. a Suzlon ad mentioning "AMS" got picked as a fake
+  // destination once real route text got OCR-garbled. Requiring proximity avoids
+  // grabbing those false positives.
+  const matches = [...upper.matchAll(/\b[A-Z]{3}\b/g)].filter(m => KNOWN_AIRPORT_CODES.has(m[0]));
+  if (matches.length < 2) return null;
+  let best = null, bestDist = Infinity;
+  for (let i = 0; i < matches.length; i++) {
+    for (let j = i + 1; j < matches.length; j++) {
+      if (matches[i][0] === matches[j][0]) continue;
+      const dist = matches[j].index - matches[i].index;
+      if (dist < bestDist) { bestDist = dist; best = [matches[i][0], matches[j][0]]; }
+    }
+  }
+  return (best && bestDist <= 400) ? best : null;
+}
+// Airport codes are conventionally printed in parentheses next to the city name,
+// e.g. "Delhi (DEL) to Bangalore (BLR)" — a strong, whitelist-free signal, and it
+// gives us the actual name as printed on the ticket rather than a guess.
+function findParenRoute(text) {
+  // Name chars deliberately exclude newlines/tabs — allowing them let the match
+  // jump across lines and swallow a stray trailing letter from the line above
+  // (e.g. "...22C\nDelhi (DEL)" was capturing "C\nDelhi" as the city name).
+  const matches = [...text.matchAll(/([A-Za-z][A-Za-z. ]{1,24}?)[ ]*\(([A-Z]{3})\)/g)];
+  if (matches.length < 2) return null;
+  // Strip leading connector words ("to Bengaluru" -> "Bengaluru") that get swept
+  // up when the previous airport's "(CODE)" sits right before this one's name.
+  const clean = s => s.trim().replace(/\s{2,}/g, " ").replace(/^(to|from|and|-|→|\/)\s+/i, "");
+  return [
+    { name: clean(matches[0][1]), code: matches[0][2] },
+    { name: clean(matches[1][1]), code: matches[1][2] },
+  ];
+}
+
+// Friendly names for common airport codes, so we can show "Delhi (DEL)" even when
+// the ticket text doesn't spell the city name next to the code itself.
+const AIRPORT_NAMES = {
+  DEL:"Delhi", BOM:"Mumbai", BLR:"Bengaluru", MAA:"Chennai", CCU:"Kolkata", HYD:"Hyderabad",
+  PNQ:"Pune", AMD:"Ahmedabad", GOI:"Goa", COK:"Kochi", JAI:"Jaipur", LKO:"Lucknow", PAT:"Patna",
+  GAU:"Guwahati", IXC:"Chandigarh", IXB:"Bagdogra", IXR:"Ranchi", IXJ:"Jammu", IXL:"Leh",
+  IDR:"Indore", NAG:"Nagpur", BBI:"Bhubaneswar", VNS:"Varanasi", ATQ:"Amritsar", SXR:"Srinagar",
+  IXA:"Agartala", STV:"Surat", RPR:"Raipur", TRV:"Thiruvananthapuram", CJB:"Coimbatore",
+  VGA:"Vijayawada", VTZ:"Visakhapatnam", IXM:"Madurai", IXE:"Mangalore", UDR:"Udaipur", JDH:"Jodhpur",
+  LHR:"London", LGW:"London", JFK:"New York", EWR:"Newark", LAX:"Los Angeles", ORD:"Chicago",
+  DXB:"Dubai", SIN:"Singapore", HKG:"Hong Kong", CDG:"Paris", FRA:"Frankfurt", AMS:"Amsterdam",
+  SYD:"Sydney", MEL:"Melbourne", YYZ:"Toronto", YVR:"Vancouver", BKK:"Bangkok", KUL:"Kuala Lumpur",
+  DOH:"Doha", AUH:"Abu Dhabi", IST:"Istanbul", ICN:"Seoul", NRT:"Tokyo", HND:"Tokyo",
+  SFO:"San Francisco", SEA:"Seattle", BOS:"Boston", MIA:"Miami", AKL:"Auckland", MNL:"Manila",
+  CMB:"Colombo", KTM:"Kathmandu", DAC:"Dhaka",
+};
+
+// Combines both route-detection strategies and returns a display string (with
+// names where possible) plus the bare codes, for use in the title.
+function guessRoute(text) {
+  const paren = findParenRoute(text);
+  if (paren) {
+    return {
+      display: paren.map(p => p.name ? `${p.name} (${p.code})` : p.code).join(" → "),
+      codes: [paren[0].code, paren[1].code],
+    };
+  }
+  const known = findKnownRoute(text);
+  if (known) {
+    return {
+      display: known.map(c => AIRPORT_NAMES[c] ? `${AIRPORT_NAMES[c]} (${c})` : c).join(" → "),
+      codes: known,
+    };
+  }
+  return null;
+}
+
+// Some boarding passes print the terminal in parentheses right next to each
+// airport code in the route itself — e.g. "BLR (T1) → DEL (T1)" — instead of
+// (or in addition to) a labeled "Terminal:" line. Given the two route codes,
+// this looks for "<code> (T#)" right after each one.
+function findRouteTerminals(text, codes) {
+  if (!codes || codes.length < 2) return [];
+  return codes.map(code => {
+    const m = text.match(new RegExp(`\\b${code}\\s*\\(T?(\\d{1,2}[A-Za-z]?)\\)`, "i"));
+    return m ? "T" + m[1].toUpperCase() : "";
+  });
+}
+// Guards against a specific OCR failure mode: bold/stylized single digits (like the
+// "1" glyph on some boarding passes) can get their two strokes read as separate
+// characters, producing a doubled digit ("T1" -> "T11"). No real airport terminal is
+// denoted with a repeated digit like T11/T22/T33, so treat those as untrustworthy and
+// fall back to the next-best source instead of showing a made-up terminal.
+function isPlausibleTerminal(val) {
+  if (!val) return false;
+  const digits = (val.replace(/^T/i, "").match(/^\d+/) || [""])[0];
+  if (digits.length === 2 && digits[0] === digits[1]) return false;
+  return true;
+}
+
+// Scores each category by keyword signal strength instead of a first-match if/else
+// chain — this matters because flight tickets routinely mention "check-in" (web
+// check-in), which would otherwise get misclassified as a hotel.
+function detectCategory(text, flightMatch) {
+  const lower = text.toLowerCase();
+  const scores = { flight: 0, train: 0, hotel: 0, cab: 0, meeting: 0 };
+  if (/\bboarding pass\b/.test(lower)) scores.flight += 3;
+  if (/\be-?ticket\b|\bitinerary\b/.test(lower)) scores.flight += 2;
+  if (/\bflight\b/.test(lower)) scores.flight += 2;
+  if (/\bairlines?\b/.test(lower)) scores.flight += 2;
+  if (/\bgate\b/.test(lower)) scores.flight += 1;
+  if (/\bterminal\b/.test(lower)) scores.flight += 1;
+  if (flightMatch) scores.flight += 2;
+  if (/\bpnr\b/.test(lower)) { scores.flight += 1; scores.train += 1; }
+  if (/\btrain\b|\bcoach\b|\bplatform\b/.test(lower)) scores.train += 3;
+  if (/\bhotel\b/.test(lower)) scores.hotel += 3;
+  if (/\breservation confirm/.test(lower)) scores.hotel += 2;
+  if (/\bcheck-?in\b|\bcheck-?out\b/.test(lower)) scores.hotel += 1; // weak — also common on flights
+  if (/\bcab\b|\btaxi\b|\buber\b|\bola\b|\bdriver\b|\bpickup\b|\bchauffeur\b|\bmoveinsync\b|\bvehicle\s*no\b/.test(lower)) scores.cab += 3;
+  if (/\bmeeting\b|\bappointment\b|\bagenda\b|\bcall with\b/.test(lower)) scores.meeting += 3;
+
+  let best = null, bestScore = 0;
+  for (const cat in scores) {
+    if (scores[cat] > bestScore) { bestScore = scores[cat]; best = cat; }
+  }
+  return best;
+}
+
+// Boilerplate that regularly shows up as the first line(s) of an extracted ticket —
+// never useful as a title, so it's filtered out of the line-based title fallback.
+const NOISE_LINE_PATTERNS = [
+  /boarding pass/i, /please review/i, /membership\s*id/i, /terms (and|&) conditions/i,
+  /e-?ticket/i, /itinerary receipt/i, /keep this (for|as)/i, /baggage allowance/i,
+  /important information/i, /check-?in (opens|closes)/i, /frequent flyer/i, /customer care/i,
+  /\bclass\b/i, /\bcabin\b/i, /\bfare\s*(type|basis|rules?)\b/i,
+];
+
+// Many boarding passes lay out several "LABEL:" headers on one line with their
+// values column-aligned on the next line — e.g. "SEAT: ZONE:" followed by
+// "11G 1" — instead of the label and value sitting right next to each other.
+// A plain "Seat: <value>" regex never finds anything in that layout, so this
+// reconstructs the grid into a label -> value lookup as a fallback.
+// Known boarding-pass grid labels. Matching against a fixed list (rather than
+// "any word before a colon") matters for OCR'd photos specifically: a scanned
+// boarding pass often has vertical/rotated side text (e.g. "STAR ALLIANCE"
+// printed sideways along the card edge), and OCR frequently drops one stray
+// character from that into the start of an unrelated horizontal line — e.g.
+// "BOOKING REF:" becomes "o BOOKING REF:". A generic "any letters before a
+// colon" regex would capture "O BOOKING REF" as the label and never match;
+// anchoring to known label words sidesteps that entirely.
+const GRID_LABELS = ["BOOKING REF", "E-TICKET-NO", "E-TICKET NO", "CLASS", "SEAT", "ZONE", "GATE", "SEQ", "TERMINAL", "PNR", "CONFIRMATION NO", "CONFIRMATION NUMBER"];
+function extractLabelGrid(text) {
+  const lines = text.split("\n").map(l => l.trim()).filter(Boolean);
+  const map = {};
+  const labelRe = new RegExp(`\\b(${GRID_LABELS.join("|")})\\s*:`, "gi");
+  for (let i = 0; i < lines.length - 1; i++) {
+    const found = [];
+    labelRe.lastIndex = 0;
+    let m;
+    while ((m = labelRe.exec(lines[i])) !== null) found.push(m[1].toUpperCase());
+    if (found.length === 0) continue;
+
+    let valueTokens = lines[i + 1].split(/\s+/).filter(Boolean);
+    // Drop a single short leading noise token (the same stray-character
+    // artifact described above, but landing on the value line instead).
+    if (valueTokens.length > found.length && valueTokens[0].length <= 2 && !/\d/.test(valueTokens[0])) {
+      valueTokens = valueTokens.slice(1);
+    }
+    // Stop before whatever looks like the NEXT grid section's labels — OCR
+    // sometimes merges "<this row's values> GATE: SEQ:" onto one line.
+    const cut = valueTokens.findIndex(t => /:$/.test(t));
+    if (cut !== -1) valueTokens = valueTokens.slice(0, cut);
+
+    if (valueTokens.length >= found.length) {
+      found.forEach((lab, idx) => { if (!(lab in map)) map[lab] = valueTokens[idx]; });
+    } else if (found.length === 1) {
+      map[found[0]] = lines[i + 1];
+    }
+  }
+  return map;
+}
+
+// A couple dozen common airline IATA codes — used to correct OCR's frequent
+// mix-up of capital "I" with lowercase "l" in short codes (photographed
+// boarding passes routinely OCR "AI" as "Al", which naive .toUpperCase()
+// turns into "AL" instead of back into "AI").
+const COMMON_AIRLINE_CODES = new Set([
+  "AI","6E","UK","SG","G8","I5","QP","IX","9W", // Indian carriers
+  "AA","DL","UA","BA","LH","AF","EK","QR","SQ","CX","JL","NH","KE","TG","MH",
+  "CI","BR","VN","TK","EY","KL","IB","AZ","SU","LX","OS","SK","AY","VS","NZ",
+]);
+function normalizeAirlineCode(code) {
+  const upper = code.toUpperCase();
+  if (COMMON_AIRLINE_CODES.has(upper)) return upper;
+  const swapped = upper.replace(/L/g, "I").replace(/0/g, "O");
+  return COMMON_AIRLINE_CODES.has(swapped) ? swapped : upper;
+}
+
+// Converts "2:30 PM" / "14:30" into a 24-hour "HH:MM" string.
+function to24h(raw) {
+  const m = raw.toUpperCase().replace(/\s+/g, "").match(/(\d{1,2}):(\d{2})(AM|PM)?/);
+  if (!m) return "";
+  let hh = parseInt(m[1], 10);
+  const mm = m[2], ampm = m[3];
+  if (ampm === "PM" && hh < 12) hh += 12;
+  if (ampm === "AM" && hh === 12) hh = 0;
+  return String(hh).padStart(2, "0") + ":" + mm;
+}
+
+// Cab confirmation SMS (e.g. MoveInSync, Ola/Uber corporate booking texts) tend
+// to be clean "Label: value." lines per field, unlike the grid-table layout of
+// boarding passes — so this is a simple direct extraction, no line-grid needed.
+function parseCabDetails(text) {
+  const result = { driverInfo: "", vehicleNo: "", pickup: "", drop: "", bookingType: "", notesBits: [] };
+
+  const bookingTypeMatch = text.match(/\bBooking\s*Type\s*:?\s*([^\n.]+)/i);
+  if (bookingTypeMatch) result.bookingType = bookingTypeMatch[1].trim();
+
+  const driverMatch = text.match(/\b(?:Chauffeur|Driver)\s*:?\s*([A-Za-z][A-Za-z\s.]*?)\s*\(?(\d{10})\)?/i);
+  if (driverMatch) result.driverInfo = `${driverMatch[1].trim()} (${driverMatch[2]})`;
+
+  // "Vehicle No:" is checked as its own label — deliberately distinct from the
+  // plain "Vehicle:" (model) match below, which stops at "No" via the colon
+  // requirement immediately after "Vehicle".
+  const vehicleNoMatch = text.match(/\bVehicle\s*No\.?\s*:?\s*([A-Z]{2}[A-Z0-9\s-]{4,10}[0-9])/i);
+  if (vehicleNoMatch) result.vehicleNo = vehicleNoMatch[1].replace(/\s+/g, "").toUpperCase();
+
+  const vehicleModelMatch = text.match(/\bVehicle\s*:\s*([^\n.]+)/i);
+  if (vehicleModelMatch) result.notesBits.push("Vehicle: " + vehicleModelMatch[1].trim());
+
+  const pickupMatch = text.match(/\bPickup\s*Address\s*:?\s*([^\n]+)/i);
+  if (pickupMatch) result.pickup = pickupMatch[1].replace(/\.$/, "").trim();
+
+  const dropMatch = text.match(/\bDrop\s*Address\s*:?\s*([^\n]+)/i);
+  if (dropMatch) result.drop = dropMatch[1].replace(/\.$/, "").trim();
+
+  const signInMatch = text.match(/sign[\s-]?in.*?otp\s*:?\s*(\d{4,6})/i);
+  const signOutMatch = text.match(/sign[\s-]?out.*?otp\s*:?\s*(\d{4,6})/i);
+  if (signInMatch) result.notesBits.push("Sign-in OTP: " + signInMatch[1]);
+  if (signOutMatch) result.notesBits.push("Sign-out OTP: " + signOutMatch[1]);
+
+  return result;
+}
+
+function parseTicketText(text) {
+  const guess = { category: null, title: "", date: "", startTime: "", endTime: "", location: "", terminal: "", terminalArrival: "", seat: "", driverInfo: "", vehicleNo: "", ref: "", notes: "" };
+
+  // Flight number e.g. AI 202, 6E 123, UA1234, 9W 234 (IATA codes are 2 chars, at least one a letter)
+  let flightMatch = text.match(/\b([A-Z][A-Z0-9]|[0-9][A-Z])[\s-]?(\d{2,4})\b/);
+  // OCR'd photos often lowercase a letter in the code (e.g. Air India's "AI"
+  // becomes "Al"), which the strict uppercase match above won't catch. Only
+  // look for that within a short window after the word "FLIGHT" — searching
+  // the whole document case-insensitively would match all kinds of unrelated
+  // "word + year" text (e.g. "in 2026").
+  if (!flightMatch) {
+    const flightIdx = text.search(/\bFLIGHT\b/i);
+    if (flightIdx !== -1) {
+      const nearby = text.slice(flightIdx, flightIdx + 60);
+      const m = nearby.match(/\b([A-Za-z]{2})[\s-]?(\d{2,4})\b/);
+      if (m && !/^(FL|NO|NU|IG|GH|HT|ER|ME)$/i.test(m[1])) flightMatch = m;
+    }
+  }
+  // Route — via names-in-parentheses first, then a whitelist of known codes. No
+  // freeform "any 3 uppercase letters near to/-/​/" fallback: that matched stray
+  // words (e.g. OCR noise) far too often to be trustworthy.
+  const route = guessRoute(text);
+  // PNR / confirmation code — the captured value must contain a digit, otherwise
+  // this matches whatever plain word happens to sit next to the label (e.g. a
+  // "Booking Ref: Class: E-Ticket-No:" grid header matching "CLASS" as if it
+  // were the code, since it's 4-8 letters too).
+  const refMatch = text.match(/(?:PNR|Confirmation(?:\s*(?:No|Number|Code))?|Booking\s*(?:ID|Ref(?:erence)?)?)\s*[:#-]?\s*((?=[A-Z0-9]*\d)[A-Z0-9]{4,8})/i);
+  // Terminal — must contain a digit (T3, Terminal 2, 1D) so it can never match a
+  // plain word like an airport or city name. Boarding passes usually print the
+  // departure terminal first and arrival terminal second, so take up to two.
+  // The gap allows "is" too, since some airlines phrase this as a sentence
+  // ("Your Departure Terminal is T1") rather than a plain "Terminal: T1" label.
+  const terminalMatches = [...text.matchAll(/\bTerm(?:inal)?\.?\s*(?:No\.?)?\s*(?:is\s*)?[:#-]?\s*(T?\d{1,2}[A-Za-z]?)\b/gi)].map(m => m[1].toUpperCase());
+  // Fallback: some boarding passes print the terminal in parentheses right next
+  // to each airport code in the route itself, e.g. "BLR (T1) → DEL (T1)" — this
+  // has no "Terminal" label to anchor on at all, so it's matched separately.
+  // Seat e.g. "Seat 14A", "Seat No: 22C"
+  const seatMatch = text.match(/\bSeat\s*(?:No\.?|Number)?\s*[:#-]?\s*([0-9]{1,3}[A-Za-z]?)\b/i);
+  // Fallback for column-grid layouts (see extractLabelGrid) where the label and
+  // value aren't adjacent, e.g. "SEAT: ZONE:" on one line, "11G 1" on the next.
+  const labelGrid = extractLabelGrid(text);
+  // Date — parsed manually below (parseDateGuess) to avoid timezone off-by-one bugs from Date/toISOString
+  const guessedDate = parseDateGuess(text);
+  // Times — prefer explicit "Departs"/"Arrives" labels, else take the first two times found in the text
+  const depLabelMatch = text.match(/\bdepart(?:s|ure)?\b[^\d]{0,20}(\d{1,2}:\d{2}\s?(?:AM|PM)?)/i);
+  const arrLabelMatch = text.match(/\barriv(?:es|al)?\b[^\d]{0,20}(\d{1,2}:\d{2}\s?(?:AM|PM)?)/i);
+  const allTimes = [...text.matchAll(/\b(\d{1,2}:\d{2}\s?(?:AM|PM)?)\b/gi)].map(mm => mm[1]);
+  const rawStart = depLabelMatch ? depLabelMatch[1] : allTimes[0];
+  const rawEnd = arrLabelMatch ? arrLabelMatch[1] : (!depLabelMatch && allTimes.length > 1 ? allTimes[1] : "");
+
+  const cabDetails = parseCabDetails(text);
+
+  // Category — scored, not first-match, so "check-in" on a flight ticket doesn't
+  // outrank the flight-specific signals and get misclassified as a hotel.
+  guess.category = detectCategory(text, flightMatch);
+
+  if (flightMatch && (guess.category === "flight" || !guess.category)) {
+    guess.title = "Flight " + normalizeAirlineCode(flightMatch[1]) + " " + flightMatch[2];
+    guess.category = guess.category || "flight";
+  }
+  if (route) guess.location = route.display;
+
+  if (guess.category === "cab" || (!guess.category && (cabDetails.driverInfo || cabDetails.vehicleNo || cabDetails.pickup))) {
+    guess.category = guess.category || "cab";
+    if (cabDetails.driverInfo) guess.driverInfo = cabDetails.driverInfo;
+    if (cabDetails.vehicleNo) guess.vehicleNo = cabDetails.vehicleNo;
+    if (cabDetails.pickup && cabDetails.drop) guess.location = cabDetails.pickup + " → " + cabDetails.drop;
+    else if (cabDetails.pickup) guess.location = cabDetails.pickup;
+    else if (cabDetails.drop) guess.location = cabDetails.drop;
+    if (cabDetails.bookingType) guess.title = cabDetails.bookingType;
+    if (cabDetails.notesBits.length) guess.notes = cabDetails.notesBits.join(". ");
+  }
+
+  const routeTerminals = route ? findRouteTerminals(text, route.codes) : [];
+
+  if (terminalMatches[0] && isPlausibleTerminal(terminalMatches[0])) guess.terminal = terminalMatches[0];
+  else if (labelGrid["TERMINAL"] && /\d/.test(labelGrid["TERMINAL"]) && isPlausibleTerminal(labelGrid["TERMINAL"])) guess.terminal = labelGrid["TERMINAL"].toUpperCase();
+  else if (routeTerminals[0] && isPlausibleTerminal(routeTerminals[0])) guess.terminal = routeTerminals[0];
+
+  if (terminalMatches[1] && isPlausibleTerminal(terminalMatches[1])) guess.terminalArrival = terminalMatches[1];
+  else if (routeTerminals[1] && isPlausibleTerminal(routeTerminals[1])) guess.terminalArrival = routeTerminals[1];
+
+  if (seatMatch) guess.seat = seatMatch[1].toUpperCase();
+  else if (labelGrid["SEAT"] && /^[0-9]{1,3}[A-Za-z]?$/.test(labelGrid["SEAT"])) guess.seat = labelGrid["SEAT"].toUpperCase();
+
+  if (refMatch) guess.ref = refMatch[1].toUpperCase();
+  else if (labelGrid["BOOKING REF"]) guess.ref = labelGrid["BOOKING REF"].toUpperCase();
+  else if (labelGrid["PNR"]) guess.ref = labelGrid["PNR"].toUpperCase();
+  else if (labelGrid["E-TICKET-NO"] || labelGrid["E-TICKET NO"]) guess.ref = (labelGrid["E-TICKET-NO"] || labelGrid["E-TICKET NO"]).toUpperCase();
+
+  if (guessedDate) guess.date = guessedDate;
+  if (rawStart) guess.startTime = to24h(rawStart);
+  if (rawEnd) guess.endTime = to24h(rawEnd);
+
+  if (!guess.title && (guess.category === "flight" || guess.category === "train") && route) {
+    guess.title = (guess.category === "flight" ? "Flight " : "Train ") + route.codes.join(" → ");
+  }
+  if (!guess.title) {
+    // Fallback: first line that isn't obvious ticket boilerplate (headers, legal text, etc.)
+    const lines = text.split("\n").map(l => l.trim()).filter(l => l.length > 3);
+    const clean = lines.find(l => !NOISE_LINE_PATTERNS.some(p => p.test(l)));
+    guess.title = (clean || lines[0] || "").slice(0, 60);
+  }
+
+  return guess;
+}
+
+// Scores how much of an auto-fill we could actually trust, so the modal can tell the
+// user whether to skim the fields or check every one of them carefully. This doesn't
+// change any extracted values — it's purely about setting the right expectation before
+// the user hits Save, since a wrong ticket/SMS should never silently look "done".
+function assessExtraction(guess) {
+  if (!guess.category) {
+    return { level: "poor", missing: [],
+      message: "Couldn't recognize this as a flight, cab, hotel or meeting booking — please pick a category and fill in the fields manually." };
+  }
+  let found = 0, expected = 0;
+  const missing = [];
+  const need = (ok, label) => { expected++; if (ok) found++; else missing.push(label); };
+
+  need(!!guess.date, "date");
+  need(!!guess.title, "title");
+
+  if (guess.category === "flight" || guess.category === "train") {
+    need(!!guess.location, "route");
+    need(!!guess.startTime, "departure time");
+    need(!!guess.ref, "booking reference");
+  } else if (guess.category === "cab") {
+    need(!!(guess.driverInfo || guess.vehicleNo), "driver/vehicle");
+    need(!!guess.location, "pickup/drop address");
+  } else {
+    need(!!guess.location, "location");
+  }
+
+  const ratio = found / expected;
+  if (ratio >= 0.75) {
+    return { level: "good", missing,
+      message: "Looks like a clean read — just double-check the details below before saving." };
+  } else if (ratio >= 0.4) {
+    return { level: "partial", missing,
+      message: "Could only partly read this one. Please check: " + missing.join(", ") + "." };
+  }
+  return { level: "poor", missing,
+    message: "Only found a little in this document — most fields below are guesses or blank. Please review everything before saving." };
+}
+
+/* ---------- Settings ---------- */
+function openSettingsModal() { document.getElementById("settingsOverlay").classList.add("show"); }
+function closeSettingsModal() { document.getElementById("settingsOverlay").classList.remove("show"); }
+
+/* ---------- Trip sharing ---------- */
+async function openShareModal() {
+  document.getElementById("shareOverlay").classList.add("show");
+  document.getElementById("shareEmail").value = "";
+  await loadMembers();
+}
+function closeShareModal() { document.getElementById("shareOverlay").classList.remove("show"); }
+
+async function loadMembers() {
+  try {
+    const members = await api(`/api/trips/${state.activeTripId}/members`);
+    renderMembers(members);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+function renderMembers(members) {
+  const el = document.getElementById("membersList");
+  if (members.length === 0) {
+    el.innerHTML = `<div style="font-size:13px;color:var(--ink-soft);">Not shared with anyone yet.</div>`;
+    return;
+  }
+  el.innerHTML = members.map(m => `
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);">
+      <div>
+        <div style="font-size:13px;font-weight:600;">${esc(m.email)}</div>
+        <div style="font-size:11px;color:var(--ink-soft);">${m.accepted ? "" : "Invited — hasn't signed in yet"}</div>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <select onchange="changeMemberRole('${m.id}', this.value)" style="font-size:12px;padding:5px 6px;border-radius:8px;border:1px solid var(--line);">
+          <option value="editor" ${m.role === "editor" ? "selected" : ""}>Editor</option>
+          <option value="viewer" ${m.role === "viewer" ? "selected" : ""}>Viewer</option>
+        </select>
+        <button class="btn-danger" style="padding:5px 8px;" onclick="removeMember('${m.id}')">Remove</button>
+      </div>
+    </div>`).join("");
+}
+
+async function inviteMember() {
+  const email = document.getElementById("shareEmail").value.trim();
+  const role = document.getElementById("shareRole").value;
+  if (!email) { toast("Enter an email address"); return; }
+  try {
+    await api(`/api/trips/${state.activeTripId}/members`, {
+      method: "POST",
+      body: JSON.stringify({ email, role }),
+    });
+    document.getElementById("shareEmail").value = "";
+    await loadMembers();
+    toast("Invited " + email);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function changeMemberRole(memberId, role) {
+  try {
+    await api(`/api/trips/${state.activeTripId}/members/${memberId}`, {
+      method: "PUT",
+      body: JSON.stringify({ role }),
+    });
+    toast("Access updated");
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+async function removeMember(memberId) {
+  if (!confirm("Remove this person's access to the trip?")) return;
+  try {
+    await api(`/api/trips/${state.activeTripId}/members/${memberId}`, { method: "DELETE" });
+    await loadMembers();
+  } catch (e) {
+    toast(e.message);
+  }
+}
+
+/* ---------- Import / Export ----------
+   Export downloads everything you own (not trips just shared with you) as a JSON
+   backup. Import recreates trips from a backup file as new trips owned by you —
+   it doesn't try to merge into someone else's shared trip. */
+async function exportData() {
+  try {
+    const list = await api("/api/trips");
+    const owned = list.filter(t => t.role === "owner");
+    const full = [];
+    for (const t of owned) {
+      const detail = await api("/api/trips/" + t.id);
+      full.push(Object.assign({}, detail.trip, { items: detail.items }));
+    }
+    const blob = new Blob([JSON.stringify({ trips: full }, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "raasta-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+    a.click();
+    URL.revokeObjectURL(url);
+  } catch (e) {
+    toast(e.message);
+  }
+}
+function triggerImport() { document.getElementById("importFile").click(); }
+document.getElementById("importFile").addEventListener("change", function(e) {
+  const f = e.target.files[0];
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = async function() {
+    try {
+      const imported = JSON.parse(reader.result);
+      if (!imported.trips) throw new Error("bad format");
+      if (!confirm(`Import ${imported.trips.length} trip(s) as new trips owned by you?`)) return;
+      for (const t of imported.trips) {
+        const created = await api("/api/trips", {
+          method: "POST",
+          body: JSON.stringify({ name: t.name, destination: t.destination, startDate: t.startDate, endDate: t.endDate }),
+        });
+        for (const it of (t.items || [])) {
+          await api(`/api/trips/${created.id}/items`, { method: "POST", body: JSON.stringify(it) });
+        }
+      }
+      await refreshTrips();
+      toast("Import complete");
+    } catch (err) {
+      toast("Could not import that file: " + err.message);
+    }
+  };
+  reader.readAsText(f);
+  e.target.value = "";
+});
+
+/* ---------- Init ---------- */
+initAutoFillClearing();
+session = loadSession();
+if (session) {
+  showApp();
+} else {
+  showSignIn();
+}
+</script>
+</body>
+</html>
